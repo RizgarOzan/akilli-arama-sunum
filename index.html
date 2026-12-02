@@ -657,6 +657,29 @@ td .blank{min-height:56px;padding:6px 18px;font-size:25px;width:100%}
 .rules{display:flex;flex-direction:column;gap:12px}
 .rules>div{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;background:var(--surface);border:2px solid var(--line);border-radius:12px;padding:12px 16px;font-size:24px;line-height:1.35}
 .rules i{font-style:normal;width:40px;height:40px;border-radius:50%;background:var(--sc);color:var(--on-color);display:grid;place-items:center;font:700 18px var(--f-mono)}
+/* kura */
+.kura{display:grid;grid-template-columns:1fr 380px;gap:30px;flex:1;min-height:0}
+.kcard{position:relative;background:var(--surface);border:2.5px solid var(--ink);border-radius:20px;box-shadow:10px 10px 0 var(--kc,var(--sc));padding:30px 40px;display:flex;flex-direction:column;justify-content:center;gap:14px;overflow:hidden}
+.kcard::before{content:"";position:absolute;left:0;right:0;top:0;height:14px;background:repeating-linear-gradient(-45deg,var(--red) 0 18px,var(--surface) 18px 27px,var(--blue) 27px 45px,var(--surface) 45px 54px)}
+.kcard.drawn{animation:deal .55s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes deal{0%{transform:rotateY(90deg) scale(.9);opacity:.3}100%{transform:none;opacity:1}}
+.kempty{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.kempty b{font-family:var(--f-display);font-weight:900;font-size:56px}
+.kempty span{font-size:28px}
+.kcard .kno{font-family:var(--f-mono);font-weight:700;font-size:20px;color:var(--muted)}
+.kcard .karac{display:flex;align-items:center;gap:18px;font-family:var(--f-display);font-weight:900;font-stretch:88%;font-size:62px;line-height:1;color:var(--kc)}
+.kcard .karac i{width:84px;height:84px;border-radius:22px;background:var(--kc);color:#fff;display:grid;place-items:center;flex:none}
+.kcard .kdur{font-size:36px;line-height:1.3;font-weight:700}
+.kcard .kgur{font-size:26px;color:var(--muted);border-top:2px dashed var(--line);padding-top:12px}
+.kcard .kgur b{color:var(--bad)}
+.kside{display:flex;flex-direction:column;gap:16px}
+.kbtn{font-family:var(--f-display);font-weight:900;font-size:44px;border:3px solid var(--ink);border-radius:20px;padding:22px;background:var(--yellow);color:#17182b;box-shadow:8px 8px 0 var(--ink)}
+.kbtn:active{transform:translate(4px,4px);box-shadow:4px 4px 0 var(--ink)}
+.kleft{font-family:var(--f-mono);font-weight:700;font-size:19px;color:var(--muted);text-align:center}
+.kroles{display:flex;flex-direction:column;gap:10px}
+.kroles div{background:var(--surface);border:2px solid var(--line);border-left:10px solid var(--sc);border-radius:12px;padding:10px 16px;font-size:22px}
+.kroles b{display:block;font-family:var(--f-display);font-weight:850;font-size:27px}
+.kroles div:nth-child(3){border-left-color:var(--bad)}
 </style>
 
 <div class="deck">
@@ -1010,6 +1033,26 @@ td .blank{min-height:56px;padding:6px 18px;font-size:25px;width:100%}
   </div>
 </section>
 
+<section class="slide" data-sec="lab" data-notes="Grup canlandırması. Sınıfı 3 kişilik gruplara böl. Her grup 'Kura çek' düğmesiyle bir kart çeker; kartlar bitene kadar aynı kart iki kez gelmez. Roller: gönderici, alıcı, gürültü. 1 dakika hazırlık, 1 dakika canlandırma. Örnek akışlar: TELEFON: Elif 'Anne, okul bitti, beni alır mısın?' der; gürültü 'Cızzzt, hat kesiliyor!' diye araya girer; anne 'Alo? Duyamıyorum' der, Elif tekrar eder, anne 'Tamam, 10 dakikaya oradayım' der. SESLİ MESAJ: Mert 'Ali, ödev kaçıncı sayfadaydı?' diye mesaj bırakır; gürültü '3 saat geçti' kartını kaldırır; Ali 'Pardon, yeni gördüm, 45. sayfa' der. E-POSTA: Ayşe yüksek sesle 'Konu boş, hocam ödev ektedir BAKARSINIZ' diye yazar; gürültü 'Ek unutuldu!' der; öğretmen 'Ödev nerede, kimsin?' diye sorar. GÖRÜNTÜLÜ ARAMA: Can 'İyi ki doğdun dedeciğim!' der; gürültü Can'ın önünde donar, 'Görüntü dondu!'; dede 'Yüzün takıldı, şimdi geldi, sağ ol' der. OKUL DUYURUSU: Zeynep müdür gibi kermesi duyurur; gürültü 'Duyuru sadece 6-A'nın grubuna gitti!' der; alıcı rolünü sınıfın geri kalanı oynar, 6-A 'Geliriz!' der, diğerleri 'Duymadık' der. Her canlandırmadan sonra sınıf altı bileşeni, aracın türünü ve aracın doğru seçilip seçilmediğini söyler.">
+  <div class="kick">Uygulama · Grup canlandırması</div>
+  <h2>Kura Çek, Canlandır</h2>
+  <div class="kura">
+    <div class="kcard" id="kcard">
+      <div class="kempty"><b>3 kişilik grup</b><span>Gönderici · Alıcı · Gürültü</span><span class="muted">Kartı çekmek için düğmeye dokun.</span></div>
+    </div>
+    <div class="kside">
+      <button class="kbtn" id="kbtn">Kura çek</button>
+      <span class="kleft" id="kleft">5 kart var</span>
+      <div class="kroles">
+        <div><b>Gönderici</b>Mesajı söyler ya da yazar.</div>
+        <div><b>Alıcı</b>Mesajı alır, cevap verir.</div>
+        <div><b>Gürültü</b>Araya girip iletişimi bozar.</div>
+      </div>
+    </div>
+  </div>
+  <div class="hook">Canlandırmadan sonra sınıf bulsun: <b>Altı bileşen ne?</b> · <b>Eş zamanlı mı, farklı zamanlı mı?</b> · <b>Kişisel mi, kitle mi?</b> · <b>Araç doğru mu?</b></div>
+</section>
+
 <section class="slide cover" data-sec="lab">
   <div class="meta">Dersin mesajı</div>
   <h1 style="font-size:120px">Doğru araç,<br><em>doğru mesaj.</em></h1>
@@ -1155,6 +1198,25 @@ $("#view").addEventListener("pointerup",e=>{if(sx===null)return;const dx=e.clien
 
 setTimeout(()=>{$("#hint").hidden=true},6000);
 $("#hint").addEventListener("click",()=>$("#hint").hidden=true);
+
+
+/* kura */
+const KUR=[
+ {a:"Telefon araması",c:"var(--green)",i:'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/>',d:"Okul bitti. Annenden seni okuldan almasını iste.",g:"Hat cızırdıyor, cümle yarım kalıyor."},
+ {a:"Sesli mesaj",c:"var(--coral)",i:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',d:"Arkadaşına ödevin kaçıncı sayfada olduğunu sor.",g:"Arkadaşın mesajı 3 saat sonra dinliyor."},
+ {a:"E-posta",c:"var(--mustard)",i:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',d:"Öğretmenine ödevini gönder.",g:"Konu boş kalıyor, ek unutuluyor."},
+ {a:"Görüntülü arama",c:"var(--blue)",i:'<rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/>',d:"Başka şehirdeki dedenin doğum gününü kutla.",g:"Görüntü donuyor, ses gidip geliyor."},
+ {a:"Okul duyurusu",c:"var(--violet)",i:'<path d="M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1zM16 8a5 5 0 0 1 0 8"/>',d:"Kermesi bütün okula duyur. Alıcı rolünü sınıfın geri kalanı oynar.",g:"Duyuru sadece bir sınıfın grubuna gidiyor."}];
+let kbag=[],kn=0,klast=-1;
+const kb=$("#kbtn");
+if(kb){kb.addEventListener("click",e=>{e.stopPropagation();
+  if(!kbag.length){do{kbag=KUR.map((_,i)=>i).sort(()=>Math.random()-.5)}while(kbag[kbag.length-1]===klast);kn=0}
+  const ki=kbag.pop();klast=ki;const x=KUR[ki];kn++;const c=$("#kcard");
+  c.style.setProperty("--kc",x.c);
+  c.innerHTML=`<span class="kno">KART ${kn} / ${KUR.length}</span><div class="karac"><i><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">${x.i}</svg></i>${x.a}</div><div class="kdur">${x.d}</div><div class="kgur"><b>Gürültü önerisi:</b> ${x.g}</div>`;
+  c.classList.remove("drawn");void c.offsetWidth;c.classList.add("drawn");
+  $("#kleft").textContent=kbag.length?`${kbag.length} kart kaldı`:"Kartlar bitti, tekrar çekince karılır";
+});}
 
 /* kapak yazısı */
 const demo=["Yarınki gezi yağmur yüzünden iptal.","Başvuru formum ektedir, teşekkür ederim.","Bu akşam 8'de görüntülü toplanıyoruz.","Konu: Bilim ve Teknoloji Haftası"];
