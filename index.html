@@ -629,6 +629,34 @@ td .blank{min-height:56px;padding:6px 18px;font-size:25px;width:100%}
 .ibx-row{padding:10px 26px}
 .ibx-row b{font-size:25px}.ibx-row span{font-size:20px}
 .ibx-row i{width:50px;height:50px}
+
+/* v6 anlatım */
+.defbox{background:var(--surface);border:2.5px solid var(--ink);border-left:14px solid var(--sc);border-radius:16px;padding:20px 28px;font-size:30px;line-height:1.45}
+.evo{display:grid;grid-template-columns:repeat(4,1fr);gap:46px;flex:1;min-height:0}
+.evo .card{position:relative;justify-content:center}
+.evo .card:not(:last-child)::after{content:"";position:absolute;right:-42px;top:50%;width:34px;height:20px;transform:translateY(-50%);background:var(--sc);clip-path:polygon(0 30%,60% 30%,60% 0,100% 50%,60% 100%,60% 70%,0 70%)}
+.card p{font-size:26px;line-height:1.4}
+.egs{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.egs span{background:var(--sc-soft);border:2px solid var(--sc);border-radius:10px;padding:6px 14px;font-size:23px;font-weight:700}
+.egs.big{flex-direction:column;gap:12px;margin-top:4px}
+.egs.big span{font-weight:400;font-size:25px}
+.card .ex{margin-top:auto;background:var(--sc-soft);border-radius:10px;padding:10px 14px;font-size:22px}
+.parts{display:flex;flex-wrap:wrap;gap:8px}
+.parts span{font-family:var(--f-mono);font-weight:700;font-size:17px;border:2px solid var(--sc);color:var(--sc);border-radius:8px;padding:4px 10px}
+.card .msg u{text-decoration:none;border-bottom:3px solid var(--green)}
+.mw .f.fx{grid-template-columns:110px 1fr auto}
+.mw .lab{font-weight:700;color:var(--muted);font-size:22px}
+.mw code{font-family:var(--f-mono);font-size:21px}
+.fields{display:flex;flex-direction:column;gap:12px}
+.fields>div{background:var(--surface);border:2px solid var(--line);border-left:10px solid var(--sc);border-radius:12px;padding:12px 18px;font-size:24px;line-height:1.35}
+.fields b{display:block;font-family:var(--f-display);font-weight:850;font-size:28px;color:var(--sc)}
+.dots{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;padding:6px 0}
+.dots i{aspect-ratio:1;border-radius:50%;background:var(--sc)}
+.pin{font-style:normal;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--sc);color:var(--on-color);font:700 16px var(--f-mono);margin-left:8px;vertical-align:middle}
+.hl2{background:var(--sc-soft);border-radius:6px;padding:0 4px}
+.rules{display:flex;flex-direction:column;gap:12px}
+.rules>div{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;background:var(--surface);border:2px solid var(--line);border-radius:12px;padding:12px 16px;font-size:24px;line-height:1.35}
+.rules i{font-style:normal;width:40px;height:40px;border-radius:50%;background:var(--sc);color:var(--on-color);display:grid;place-items:center;font:700 18px var(--f-mono)}
 </style>
 
 <div class="deck">
@@ -671,22 +699,34 @@ td .blank{min-height:56px;padding:6px 18px;font-size:25px;width:100%}
   </div>
 </section>
 
-<section class="slide" data-sec="a" data-notes="Her dokunuşta bir bileşen sahneye çıkar: gönderici, mesaj (zarf yola çıkar), kanal, alıcı, geri bildirim (cevap geri döner), gürültü (yolda şimşek). Her adımda önce 'Bu örnekte kim ya da ne?' diye sor, sonra dokun.">
+<section class="slide" data-sec="a" data-notes="Konuya giriş. Tanımı oku. Sonra 'Eskiden uzaktaki biriyle nasıl haberleşilirdi?' diye sor; mektuptan görüntülü aramaya gelen sırayı birlikte konuşun. Vurgu: araçlar değişti ama iletişimin amacı aynı kaldı.">
   <div class="kick">Bölüm 1 · BTY.6.3.2 a</div>
-  <h2>Bir Mesajın Yolculuğu</h2>
+  <h2>İletişim ve İletişim Teknolojileri</h2>
+  <div class="defbox"><b>İletişim</b>, bir bilginin, duygunun ya da düşüncenin bir kişiden başka bir kişiye aktarılmasıdır. <b>İletişim teknolojileri</b> ise bu aktarımı uzaktan, hızlı ve kolay yapmamızı sağlayan araçlardır.</div>
+  <div class="evo">
+    <div class="card"><span class="no">1</span><h3>Mektup</h3><span class="small muted">Kâğıda yazılır, postayla günler sonra ulaşır.</span></div>
+    <div class="card"><span class="no">2</span><h3>Telefon</h3><span class="small muted">Uzaktaki biriyle aynı anda konuşulur.</span></div>
+    <div class="card"><span class="no">3</span><h3>E-posta</h3><span class="small muted">Yazı ve dosya internetle saniyeler içinde gider.</span></div>
+    <div class="card"><span class="no">4</span><h3>Görüntülü arama</h3><span class="small muted">Hem ses hem görüntü aynı anda iletilir.</span></div>
+  </div>
+</section>
+
+<section class="slide" data-sec="a" data-notes="Örnek: Ali, Ayşe'ye 'Yarın okula top getir' yazıyor. Her dokunuşta bir bileşen çıkar. Her adımda önce 'Bu örnekte kim ya da ne?' diye sor, sonra dokun. Altı bileşeni tahtaya da yazdırabilirsin.">
+  <div class="kick">Bölüm 1 · BTY.6.3.2 a</div>
+  <h2>İletişimin Altı Bileşeni</h2>
   <div class="trip">
-    <div class="person p1"><div class="face">SB</div><b>Sınıf başkanı</b></div>
-    <div class="person p2"><div class="face">6A</div><b>Sınıf grubu</b></div>
+    <div class="person p1"><div class="face">A</div><b>Ali</b></div>
+    <div class="person p2"><div class="face">Ay</div><b>Ayşe</b></div>
     <div class="road"></div>
-    <div class="tl rv" style="grid-column:1;grid-row:1"><b>1 · Gönderici</b>Mesajı oluşturan ve yollayan taraftır: sınıf başkanı.</div>
+    <div class="tl rv" style="grid-column:1;grid-row:1"><b>1 · Gönderici</b>Mesajı yazan ve gönderen kişidir: Ali.</div>
     <svg class="zarf rv" viewBox="0 0 120 84"><rect x="3" y="3" width="114" height="78" rx="6" fill="var(--surface)" stroke="var(--ink)" stroke-width="5"/><path d="M5 7 60 48 115 7" fill="none" stroke="var(--coral)" stroke-width="6"/></svg>
-    <div class="tl rv" style="grid-column:2;grid-row:1"><b>2 · Mesaj</b>İletilen bilgi, duygu ya da düşünce: "Yarınki gezi iptal."</div>
-    <div class="tl rv" style="grid-column:3;grid-row:1"><b>3 · Kanal</b>Mesajın taşındığı yol: mesajlaşma uygulaması ve internet.</div>
-    <div class="tl rv" style="grid-column:1;grid-row:2"><b>4 · Alıcı</b>Mesajın ulaştığı kişiler: gruptaki bütün öğrenciler.</div>
-    <div class="back rv">Haftaya mı?</div>
-    <div class="tl rv" style="grid-column:2;grid-row:2"><b>5 · Geri bildirim</b>Alıcının verdiği karşılık: "Haftaya mı?" diye soruyor.</div>
+    <div class="tl rv" style="grid-column:2;grid-row:1"><b>2 · Mesaj</b>Aktarılan bilgidir: "Yarın okula top getir."</div>
+    <div class="tl rv" style="grid-column:3;grid-row:1"><b>3 · Kanal</b>Mesajın gittiği yoldur: internet.</div>
+    <div class="tl rv" style="grid-column:1;grid-row:2"><b>4 · Alıcı</b>Mesajı alan kişidir: Ayşe.</div>
+    <div class="back rv">Tamam!</div>
+    <div class="tl rv" style="grid-column:2;grid-row:2"><b>5 · Geri bildirim</b>Alıcının verdiği cevaptır: "Tamam, getiririm."</div>
     <svg class="bolt rv" viewBox="0 0 80 110"><path d="M48 4 10 62h26l-8 44 42-62H44z" fill="currentColor" stroke="var(--ink)" stroke-width="4" stroke-linejoin="round"/></svg>
-    <div class="tl rv gur" style="grid-column:3;grid-row:2"><b>6 · Gürültü</b>Mesajın ulaşmasını ya da anlaşılmasını engelleyen her şey: mesaj yüzlerce mesaj arasında gözden kaçıyor.</div>
+    <div class="tl rv gur" style="grid-column:3;grid-row:2"><b>6 · Gürültü</b>İletişimi bozan her şeydir: Ayşe'nin telefonunun şarjı bitebilir.</div>
   </div>
 </section>
 
@@ -706,11 +746,12 @@ td .blank{min-height:56px;padding:6px 18px;font-size:25px;width:100%}
   </div>
 </section>
 
-<section class="slide" data-sec="a" data-notes="Bir karta dokun (sarı olur), sonra doğru kutuya dokun. Yanlışsa kart sallanır. Öğrencileri tahtaya kaldır. 'Okundu' bilgisi kişinin değil uygulamanın verdiği otomatik bir karşılıktır; yine de alıcının mesajı gördüğünü bildirdiği için geri bildirim sayılabilir, bunu tartıştırabilirsin.">
+<section class="slide" data-sec="a" data-notes="Bölümün tek etkinliği. Bir karta dokun (sarı olur), sonra doğru kutuya dokun; yanlışsa kart sallanır. Altı öğrenciyi sırayla tahtaya kaldır.">
   <div class="kick">Etkinlik · BTY.6.3.2 a</div>
   <h2>Hangi Bileşen?</h2>
+  <p class="lead">Elif okuldan annesini arıyor. Her kartı doğru kutuya yerleştir.</p>
   <div class="sort">
-    <div class="tray"><button class="chip" data-k="g">Sınıfa duyuru yazan öğretmen</button><button class="chip" data-k="m">"Yarın kitaplarınızı getirin."</button><button class="chip" data-k="k">Fiber kablo, baz istasyonu, uydu</button><button class="chip" data-k="a">Duyuruyu okuyan 30 öğrenci</button><button class="chip" data-k="b">"Tamam hocam, getiririz."</button><button class="chip" data-k="r">Canlı derste donan görüntü</button><button class="chip" data-k="r">Şaka diye yazılıp yanlış anlaşılan cümle</button><button class="chip" data-k="k">Mektubu taşıyan posta</button></div>
+    <div class="tray"><button class="chip" data-k="g">Annesini arayan Elif</button><button class="chip" data-k="m">"Okul çıkışı beni alır mısın?"</button><button class="chip" data-k="k">Telefon hattı</button><button class="chip" data-k="a">Telefonu açan anne</button><button class="chip" data-k="b">"Tamam, geliyorum."</button><button class="chip" data-k="r">Hattaki cızırtı</button></div>
     <div class="bins" style="grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr">
       <div class="bin" data-k="g" style="--bc:var(--coral)"><b>Gönderici</b><span>Mesajı yollayan</span><div class="got"></div></div>
       <div class="bin" data-k="m" style="--bc:var(--coral)"><b>Mesaj</b><span>İletilen bilgi</span><div class="got"></div></div>
@@ -722,49 +763,11 @@ td .blank{min-height:56px;padding:6px 18px;font-size:25px;width:100%}
   </div>
 </section>
 
-<section class="slide" data-sec="a" data-notes="İnternet paketi bitince uygulamadan giden mesaj ve arama başarısız oluyor, normal telefon araması çalışıyor. 'Telefon aynı, neden biri çalışıp diğeri çalışmıyor?' diye sor, sonra cevabı aç.">
-  <div class="kick">Bölüm 1 · BTY.6.3.2 a</div>
-  <h2>Araç Aynı, Kanal Farklı</h2>
-  <div class="phones" style="grid-template-columns:1fr 1fr 1.05fr">
-    <div class="chat">
-      <div class="top"><span class="av">A</span><div><b>Mesajlaşma · Annem</b><small>uygulama</small></div></div>
-      <div class="feed">
-        <div class="sys">Mobil veri paketiniz bitti · 15:58</div>
-        <div class="msg out rv">Okul bitti, beni alır mısın?<span class="tm bad">Gönderilemedi</span></div>
-        <div class="sys rv">Sesli arama başarısız · İnternet yok</div>
-      </div>
-    </div>
-    <div class="chat">
-      <div class="top"><span class="av" style="background:var(--green)">T</span><div><b>Telefon · Son aramalar</b><small>mobil şebeke</small></div></div>
-      <div class="calls"><div class="call rv"><b>Annem</b><span>Giden arama · 1 dk 12 sn</span><time>16:02</time></div><div class="call"><b>Babam</b><span>Gelen arama · 3 dk</span><time>Dün</time></div></div>
-    </div>
-    <div style="display:flex;flex-direction:column;justify-content:center;gap:18px">
-      <p class="small muted">Aynı telefondan uygulama araması çalışmadı, normal arama çalıştı. Neden?</p>
-      <button class="blank block"><span class="ph">Cevap için dokun</span><span class="a">Telefon bir <b>araçtır</b>; mesajın gittiği yol ise <b>kanaldır</b>. Uygulama <b>internet</b> üzerinden, normal arama <b>mobil şebeke</b> üzerinden gider. Kanal kapanınca araç çalışsa da mesaj ulaşmaz.</span></button>
-    </div>
-  </div>
-</section>
-
-<section class="slide" data-sec="a" data-notes="Kazanım 'farklı ve eş zamanlı iletişim sürecinde' bileşenleri istiyor. Aynı mesaj iki farklı yoldan gidiyor; kanal, geri bildirimin zamanı ve gürültü değişiyor. Kartı seç, tabloda doğru hücreye dokun.">
-  <div class="kick">Etkinlik · BTY.6.3.2 a</div>
-  <h2>Aynı Mesaj, İki Yol</h2>
-  <p class="lead">Mesaj: <b>"Yarın beden eğitimi var, eşofmanla gel."</b> Bir kez telefonla aranarak, bir kez EBA mesajıyla iletiliyor.</p>
-  <div class="sort">
-    <div class="tray"><button class="chip" data-k="tk">Mobil şebeke</button><button class="chip" data-k="ek">İnternet</button><button class="chip" data-k="tb">Hemen: "Tamam, giyerim."</button><button class="chip" data-k="eb">Saatler sonra gelen cevap</button><button class="chip" data-k="tg">Hat çekmiyor, ses cızırdıyor</button><button class="chip" data-k="eg">Mesaj gözden kaçıyor</button></div>
-    <div class="twoway">
-      <span></span><b class="th" style="--bc:var(--blue)">Telefon araması · eş zamanlı</b><b class="th" style="--bc:var(--mustard)">EBA mesajı · farklı zamanlı</b>
-      <span class="rh">Kanal</span><div class="bin" data-k="tk" style="--bc:var(--blue)"><div class="got"></div></div><div class="bin" data-k="ek" style="--bc:var(--mustard)"><div class="got"></div></div>
-      <span class="rh">Geri bildirim</span><div class="bin" data-k="tb" style="--bc:var(--blue)"><div class="got"></div></div><div class="bin" data-k="eb" style="--bc:var(--mustard)"><div class="got"></div></div>
-      <span class="rh">Gürültü</span><div class="bin" data-k="tg" style="--bc:var(--blue)"><div class="got"></div></div><div class="bin" data-k="eg" style="--bc:var(--mustard)"><div class="got"></div></div>
-    </div>
-  </div>
-</section>
-
 <section class="slide" data-sec="b" data-notes="Aynı soru iki farklı yoldan soruluyor. Cevap açılmadan 'Ayşe ne zaman cevap verir?' diye tahmin ettir. Programdaki adı 'farklı zamanlı'; bazı kaynaklar 'eş zamansız' ya da 'asenkron' der. Sonra tartıştır: "Mesajlaşma uygulamasında yazışmak hangisidir?" Cevap: kullanıma göre değişir; iki taraf aynı anda yazışıyorsa eş zamanlı, saatler sonra okunuyorsa farklı zamanlı. Avantaj ve dezavantajları da sözlü sor: eş zamanlıda cevap hemen gelir ama iki taraf aynı anda müsait olmalı; farklı zamanlıda düşünerek cevap verilir, yazılanlar kalır ama cevap gecikebilir.">
   <div class="kick">Bölüm 2 · BTY.6.3.2 b, c</div>
   <h2>Eş Zamanlı ve Farklı Zamanlı İletişim</h2>
   <div class="lanes lane-wrap">
-    <div class="lane" style="--bc:var(--blue)"><h3>Eş zamanlı</h3><span class="def">İki taraf aynı anda bağlıdır, cevap hemen gelir.</span>
+    <div class="lane" style="--bc:var(--blue)"><h3>Eş zamanlı</h3><span class="def">İki taraf aynı anda bağlıdır, cevap hemen gelir. Örnek: telefon, görüntülü arama, canlı ders.</span>
       <div class="feed">
         <div class="sys">Telefon görüşmesi · 19:02</div>
         <div class="msg out"><span class="who">Mert</span>Ödev kaçıncı sayfadaydı?</div>
@@ -772,7 +775,7 @@ td .blank{min-height:56px;padding:6px 18px;font-size:25px;width:100%}
         <div class="msg out rv"><span class="who">Mert</span>Tamam, sağ ol!</div>
         <div class="sys rv">Görüşme bitti · 19:03</div>
       </div></div>
-    <div class="lane" style="--bc:var(--mustard)"><h3>Farklı zamanlı</h3><span class="def">Mesaj bekler; alıcı uygun olduğunda dinler ve cevaplar.</span>
+    <div class="lane" style="--bc:var(--mustard)"><h3>Farklı zamanlı</h3><span class="def">Mesaj bekler; alıcı uygun olduğunda bakar ve cevaplar. Örnek: e-posta, mektup, sesli mesaj, istediğin zaman izlediğin video.</span>
       <div class="feed">
         <div class="msg out"><span class="who">Mert · sesli mesaj 0:06</span>"Ödev kaçıncı sayfadaydı?"<span class="tm">19:02</span></div>
         <div class="clock rv">3 saat sonra</div>
@@ -781,32 +784,29 @@ td .blank{min-height:56px;padding:6px 18px;font-size:25px;width:100%}
   </div>
 </section>
 
-<section class="slide" data-sec="b" data-notes="Kapsam: mesaj kaç kişiye ulaşıyor? Kişisel iletişim bir kişiye ya da küçük bir gruba, kitle iletişimi aynı anda çok sayıda kişiye yöneliktir. YouTube videosu yorumlarla çift yönlü olabilir ama yine kitle iletişimidir.">
-  <div class="kick">Etkinlik · BTY.6.3.2 b</div>
+<section class="slide" data-sec="b" data-notes="İletişim araçlarını gruplamanın ikinci yolu: mesaj kaç kişiye ulaşıyor? Örnekleri okumadan önce sınıftan iste. YouTube videosu da kitle iletişimidir; yorumlarla cevap verilebilse de aynı anda binlerce kişiye ulaşır.">
+  <div class="kick">Bölüm 2 · BTY.6.3.2 b</div>
   <h2>Kişisel İletişim ve Kitle İletişimi</h2>
-  <div class="sort">
-    <div class="tray"><button class="chip" data-k="k">Aile mesaj grubu</button><button class="chip" data-k="t">Okulun Instagram duyurusu</button><button class="chip" data-k="t">Okulun web sitesi</button><button class="chip" data-k="k">Dedeyle telefon görüşmesi</button><button class="chip" data-k="t">YouTube canlı yayını</button><button class="chip" data-k="k">Öğretmene e-posta</button></div>
-    <div class="bins" style="grid-template-columns:1fr 1fr">
-      <div class="bin" data-k="k" style="--bc:var(--blue)"><b>Kişisel iletişim</b><span>Bir kişiye ya da küçük bir gruba yöneliktir.</span><div class="got"></div></div>
-      <div class="bin" data-k="t" style="--bc:var(--violet)"><b>Kitle iletişimi</b><span>Aynı anda çok sayıda kişiye ulaşır.</span><div class="got"></div></div>
-    </div>
+  <div class="grid2 fill">
+    <div class="card" style="--sc:var(--blue)"><span class="tag">Kapsamına göre · 1</span><h3>Kişisel iletişim</h3><p>Mesaj bir kişiye ya da küçük bir gruba gider. Karşı taraf genellikle cevap verir.</p>
+      <div class="egs"><span>Annenle telefonda konuşmak</span><span>Arkadaşına mesaj atmak</span><span>Öğretmenine e-posta yazmak</span></div></div>
+    <div class="card" style="--sc:var(--violet)"><span class="tag">Kapsamına göre · 2</span><h3>Kitle iletişimi</h3><p>Mesaj aynı anda çok sayıda kişiye ulaşır. Herkese aynı mesaj gider.</p>
+      <div class="egs"><span>Televizyonda haber</span><span>Radyo</span><span>Gazete</span><span>Okulun web sitesindeki duyuru</span><span>YouTube videosu</span></div></div>
   </div>
 </section>
 
-<section class="slide" data-sec="b" data-notes="Biçim: mesaj hangi şekilde taşınıyor? Yazılı araçlar harflerle, sesli araçlar yalnızca sesle, görsel-işitsel araçlar ses ve görüntüyle iletir.">
-  <div class="kick">Etkinlik · BTY.6.3.2 b</div>
+<section class="slide" data-sec="b" data-notes="Üçüncü ölçüt: mesaj hangi biçimde iletiliyor? Her sütunda 'Başka hangi araç girer?' diye sor.">
+  <div class="kick">Bölüm 2 · BTY.6.3.2 b</div>
   <h2>Yazılı, Sesli ve Görsel-İşitsel Araçlar</h2>
-  <div class="sort">
-    <div class="tray"><button class="chip" data-k="y">SMS</button><button class="chip" data-k="s">Podcast</button><button class="chip" data-k="g">Görüntülü arama</button><button class="chip" data-k="y">Gazete</button><button class="chip" data-k="s">Telsiz</button><button class="chip" data-k="g">Televizyon</button><button class="chip" data-k="y">E-posta</button><button class="chip" data-k="s">Radyo</button></div>
-    <div class="bins" style="grid-template-columns:repeat(3,1fr)">
-      <div class="bin" data-k="y" style="--bc:var(--coral)"><b>Yazılı</b><span>Mesaj harflerle iletilir.</span><div class="got"></div></div>
-      <div class="bin" data-k="s" style="--bc:var(--blue)"><b>Sesli</b><span>Yalnızca ses iletilir.</span><div class="got"></div></div>
-      <div class="bin" data-k="g" style="--bc:var(--green)"><b>Görsel-işitsel</b><span>Ses ve görüntü birlikte iletilir.</span><div class="got"></div></div>
-    </div>
+  <div class="grid3 fill">
+    <div class="card" style="--sc:var(--coral)"><span class="tag">Biçimine göre · 1</span><h3>Yazılı</h3><p>Mesaj harflerle, yazı olarak iletilir.</p><div class="egs"><span>Mesaj</span><span>E-posta</span><span>Mektup</span><span>Gazete</span></div></div>
+    <div class="card" style="--sc:var(--blue)"><span class="tag">Biçimine göre · 2</span><h3>Sesli</h3><p>Mesaj yalnızca sesle iletilir.</p><div class="egs"><span>Telefon görüşmesi</span><span>Sesli mesaj</span><span>Radyo</span></div></div>
+    <div class="card" style="--sc:var(--green)"><span class="tag">Biçimine göre · 3</span><h3>Görsel-işitsel</h3><p>Ses ve görüntü birlikte iletilir.</p><div class="egs"><span>Görüntülü arama</span><span>Televizyon</span><span>Video</span></div></div>
   </div>
+  <div class="hook">Bir aracı üç soruyla tanırız: <b>Ne zaman?</b> (eş zamanlı / farklı zamanlı) · <b>Kime?</b> (kişisel / kitle) · <b>Nasıl?</b> (yazılı / sesli / görsel-işitsel)</div>
 </section>
 
-<section class="slide" data-sec="b" data-notes="MEB'in önerdiği sınıflama tablosunun kart hâli. Her satırda öğrenci bir damga seçer; yanlışsa kırmızı olur ve doğrusu gösterilir. Dört kartı dört öğrenciye ver.">
+<section class="slide" data-sec="b" data-notes="Bölümün etkinliği, MEB'in önerdiği sınıflama tablosunun kart hâli. Her satırda öğrenci bir seçenek seçer; yanlışsa kırmızı olur ve doğrusu gösterilir. Dört kartı dört öğrenciye ver. YouTube videosu farklı zamanlıdır, çünkü herkes istediği zaman izler.">
   <div class="kick">Etkinlik · BTY.6.3.2 c</div>
   <h2>Araç Kimlik Kartları</h2>
   <div class="ids" style="grid-template-columns:repeat(4,1fr);gap:20px">
@@ -814,71 +814,68 @@ td .blank{min-height:56px;padding:6px 18px;font-size:25px;width:100%}
       <div class="rowx qz" data-a="0"><span>ZAMAN</span><div class="opts"><button class="opt">Eş zamanlı</button><button class="opt">Farklı zamanlı</button></div></div><div class="rowx qz" data-a="0"><span>KAPSAM</span><div class="opts"><button class="opt">Kişisel</button><button class="opt">Kitle</button></div></div><div class="rowx qz" data-a="2"><span>BİÇİM</span><div class="opts"><button class="opt">Yazılı</button><button class="opt">Sesli</button><button class="opt">Görsel-işitsel</button></div></div></div>
     <div class="idc" style="--sc:var(--mustard)"><div class="hd">E-posta<small>NO 02</small></div>
       <div class="rowx qz" data-a="1"><span>ZAMAN</span><div class="opts"><button class="opt">Eş zamanlı</button><button class="opt">Farklı zamanlı</button></div></div><div class="rowx qz" data-a="0"><span>KAPSAM</span><div class="opts"><button class="opt">Kişisel</button><button class="opt">Kitle</button></div></div><div class="rowx qz" data-a="0"><span>BİÇİM</span><div class="opts"><button class="opt">Yazılı</button><button class="opt">Sesli</button><button class="opt">Görsel-işitsel</button></div></div></div>
-    <div class="idc" style="--sc:var(--violet)"><div class="hd">Forum<small>NO 03</small></div>
-      <div class="rowx qz" data-a="1"><span>ZAMAN</span><div class="opts"><button class="opt">Eş zamanlı</button><button class="opt">Farklı zamanlı</button></div></div><div class="rowx qz" data-a="1"><span>KAPSAM</span><div class="opts"><button class="opt">Kişisel</button><button class="opt">Kitle</button></div></div><div class="rowx qz" data-a="0"><span>BİÇİM</span><div class="opts"><button class="opt">Yazılı</button><button class="opt">Sesli</button><button class="opt">Görsel-işitsel</button></div></div></div>
-    <div class="idc" style="--sc:var(--green)"><div class="hd">Podcast<small>NO 04</small></div>
-      <div class="rowx qz" data-a="1"><span>ZAMAN</span><div class="opts"><button class="opt">Eş zamanlı</button><button class="opt">Farklı zamanlı</button></div></div><div class="rowx qz" data-a="1"><span>KAPSAM</span><div class="opts"><button class="opt">Kişisel</button><button class="opt">Kitle</button></div></div><div class="rowx qz" data-a="1"><span>BİÇİM</span><div class="opts"><button class="opt">Yazılı</button><button class="opt">Sesli</button><button class="opt">Görsel-işitsel</button></div></div></div>
+    <div class="idc" style="--sc:var(--green)"><div class="hd">Sesli mesaj<small>NO 03</small></div>
+      <div class="rowx qz" data-a="1"><span>ZAMAN</span><div class="opts"><button class="opt">Eş zamanlı</button><button class="opt">Farklı zamanlı</button></div></div><div class="rowx qz" data-a="0"><span>KAPSAM</span><div class="opts"><button class="opt">Kişisel</button><button class="opt">Kitle</button></div></div><div class="rowx qz" data-a="1"><span>BİÇİM</span><div class="opts"><button class="opt">Yazılı</button><button class="opt">Sesli</button><button class="opt">Görsel-işitsel</button></div></div></div>
+    <div class="idc" style="--sc:var(--violet)"><div class="hd">YouTube videosu<small>NO 04</small></div>
+      <div class="rowx qz" data-a="1"><span>ZAMAN</span><div class="opts"><button class="opt">Eş zamanlı</button><button class="opt">Farklı zamanlı</button></div></div><div class="rowx qz" data-a="1"><span>KAPSAM</span><div class="opts"><button class="opt">Kişisel</button><button class="opt">Kitle</button></div></div><div class="rowx qz" data-a="2"><span>BİÇİM</span><div class="opts"><button class="opt">Yazılı</button><button class="opt">Sesli</button><button class="opt">Görsel-işitsel</button></div></div></div>
   </div>
 </section>
 
-<section class="slide" data-sec="c" data-notes="Üstteki dört soru araç seçmenin ölçütleri (MEB: hızlı/yavaş, resmî/gayriresmî, bireysel/kitle; kayıt ihtiyacını ben ekledim). Her bildirimde sınıf önce aracı ve gerekçesini söylesin, sonra bir öğrenci uygulamaya dokunsun. Gerekçeyi dört soruya bağlayabiliyorsa farklı bir cevap da kabul edilebilir; bunu sözlü belirt.">
-  <div class="kick">Bölüm 3 · BTY.6.3.3 a</div>
+<section class="slide" data-sec="c" data-notes="Araç seçmenin ölçütleri. MEB'in ölçütleri: hızlı/yavaş, resmî/gayriresmî, bireysel/kitle. Kayıt ihtiyacını ben ekledim. Her kartta örneği okumadan önce sınıfa sor.">
+  <div class="kick">Bölüm 3 · BTY.6.3.3 a, c</div>
+  <h2>Araç Seçerken Sorulan Dört Soru</h2>
+  <p class="lead">Her iletişim aracı her iş için uygun değildir. Aracı seçmeden önce şu dört soruyu sorarız.</p>
+  <div class="grid4 fill">
+    <div class="card"><span class="no">1</span><h3>Acil mi?</h3><span class="small">Cevap hemen gerekiyorsa eş zamanlı bir araç seçilir.</span><span class="ex">Okulda hastalandın → <b>telefonla ara</b></span></div>
+    <div class="card"><span class="no">2</span><h3>Resmî mi?</h3><span class="small">Öğretmene ya da bir kuruma yazılıyorsa düzgün ve kurallı yazılır.</span><span class="ex">Öğretmene ödev → <b>e-posta</b></span></div>
+    <div class="card"><span class="no">3</span><h3>Kaç kişiye?</h3><span class="small">Çok kişiye ulaşılacaksa kitle iletişim aracı seçilir.</span><span class="ex">Bütün okula duyuru → <b>okulun sitesi</b></span></div>
+    <div class="card"><span class="no">4</span><h3>Kayıt gerekli mi?</h3><span class="small">Sonra bakılacaksa yazılı ve saklanan bir araç seçilir.</span><span class="ex">Belge göndereceksin → <b>e-posta</b></span></div>
+  </div>
+</section>
+
+<section class="slide" data-sec="c" data-notes="Bölümün etkinliği. Her durumda sınıf önce aracı ve hangi soruya göre seçtiğini söylesin, sonra bir öğrenci uygulamaya dokunsun. Gerekçesi mantıklıysa farklı bir cevap da kabul edilebilir.">
+  <div class="kick">Etkinlik · BTY.6.3.3 a</div>
   <h2>Hangi Uygulamayı Açarsın?</h2>
-  <div class="qstrip"><span>Seçmeden önce sor:</span><b>1 · Acil mi?</b><b>2 · Resmî mi?</b><b>3 · Kaç kişiye?</b><b>4 · Kayıt gerekli mi?</b></div>
+  
   <div class="scen">
-    <div class="notif qz" data-a="2"><span class="q">Robotik kulübüne başvuru formunu göndereceksin.</span><div class="apps"><button class="app"><i style="background:var(--green)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i>Telefon</button><button class="app"><i style="background:var(--blue)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg></i>Görüntülü</button><button class="app"><i style="background:var(--mustard)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></i>E-posta</button><button class="app"><i style="background:var(--coral)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></i>Mesaj</button><button class="app"><i style="background:var(--violet)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></i>Okul sitesi</button></div><span class="fb">Resmî, ekli ve kayıtlı olmalı.</span></div>
-    <div class="notif qz" data-a="1"><span class="q">Grup ödevi için dört kişi akşam birlikte plan yapacak.</span><div class="apps"><button class="app"><i style="background:var(--green)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i>Telefon</button><button class="app"><i style="background:var(--blue)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg></i>Görüntülü</button><button class="app"><i style="background:var(--mustard)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></i>E-posta</button><button class="app"><i style="background:var(--coral)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></i>Mesaj</button><button class="app"><i style="background:var(--violet)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></i>Okul sitesi</button></div><span class="fb">Herkes aynı anda konuşup tartışabilir.</span></div>
-    <div class="notif qz" data-a="4"><span class="q">Kütüphaneye yeni kitaplar geldi, bütün okul duymalı.</span><div class="apps"><button class="app"><i style="background:var(--green)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i>Telefon</button><button class="app"><i style="background:var(--blue)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg></i>Görüntülü</button><button class="app"><i style="background:var(--mustard)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></i>E-posta</button><button class="app"><i style="background:var(--coral)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></i>Mesaj</button><button class="app"><i style="background:var(--violet)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></i>Okul sitesi</button></div><span class="fb">Çok kişiye ulaşacak bir kitle aracı gerekir.</span></div>
+    <div class="notif qz" data-a="2"><span class="q">Öğretmenine ödev dosyanı göndereceksin.</span><div class="apps"><button class="app"><i style="background:var(--green)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i>Telefon</button><button class="app"><i style="background:var(--blue)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg></i>Görüntülü</button><button class="app"><i style="background:var(--mustard)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></i>E-posta</button><button class="app"><i style="background:var(--coral)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></i>Mesaj</button><button class="app"><i style="background:var(--violet)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></i>Okul sitesi</button></div><span class="fb">Resmî, dosya eklenebilir ve kayıtlı kalır.</span></div>
+    <div class="notif qz" data-a="3"><span class="q">Arkadaşına yarın okula ne getireceğini soracaksın.</span><div class="apps"><button class="app"><i style="background:var(--green)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i>Telefon</button><button class="app"><i style="background:var(--blue)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg></i>Görüntülü</button><button class="app"><i style="background:var(--mustard)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></i>E-posta</button><button class="app"><i style="background:var(--coral)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></i>Mesaj</button><button class="app"><i style="background:var(--violet)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></i>Okul sitesi</button></div><span class="fb">Kısa ve günlük bir soru.</span></div>
+    <div class="notif qz" data-a="4"><span class="q">Okul, gezi duyurusunu bütün velilere yapacak.</span><div class="apps"><button class="app"><i style="background:var(--green)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i>Telefon</button><button class="app"><i style="background:var(--blue)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg></i>Görüntülü</button><button class="app"><i style="background:var(--mustard)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></i>E-posta</button><button class="app"><i style="background:var(--coral)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></i>Mesaj</button><button class="app"><i style="background:var(--violet)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></i>Okul sitesi</button></div><span class="fb">Çok kişiye ulaşacak bir araç gerekir.</span></div>
     <div class="notif qz" data-a="0"><span class="q">Okulda miden bulandı, annenin hemen gelmesi gerekiyor.</span><div class="apps"><button class="app"><i style="background:var(--green)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i>Telefon</button><button class="app"><i style="background:var(--blue)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg></i>Görüntülü</button><button class="app"><i style="background:var(--mustard)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></i>E-posta</button><button class="app"><i style="background:var(--coral)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></i>Mesaj</button><button class="app"><i style="background:var(--violet)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></i>Okul sitesi</button></div><span class="fb">Acil durumda cevap hemen gerekir.</span></div>
   </div>
 </section>
 
-<section class="slide" data-sec="c" data-notes="BTY.6.3.3 c: araç uygunluğunu değerlendirme. Her vakada önce 'Bu araç neden kötü bir seçim?' diye sor, sonra atlanan soruyu seçtir. Daha uygun aracı sözlü söyletebilirsin; ekranda da çıkar.">
-  <div class="kick">Etkinlik · BTY.6.3.3 c</div>
-  <h2>Burada Yanlış Araç Seçildi</h2>
-  <div class="scen" style="grid-template-columns:repeat(3,1fr)">
-    <div class="notif qz" data-a="2"><span class="q">Servis şoförü yarın 15 dakika geç geleceğini söylemek için 30 veliyi tek tek arıyor.</span><span class="small muted">Hangi soru atlanmış?</span><div class="opts four"><button class="opt">Acil mi?</button><button class="opt">Resmî mi?</button><button class="opt">Kaç kişiye?</button><button class="opt">Kayıt gerekli mi?</button></div><span class="fb">Daha uygun: servis grubuna tek bir mesaj.</span></div>
-    <div class="notif qz" data-a="3"><span class="q">Bir öğrenci ödevini öğretmenine sesli mesajla okuyarak gönderiyor.</span><span class="small muted">Hangi soru atlanmış?</span><div class="opts four"><button class="opt">Acil mi?</button><button class="opt">Resmî mi?</button><button class="opt">Kaç kişiye?</button><button class="opt">Kayıt gerekli mi?</button></div><span class="fb">Daha uygun: EBA'dan ya da e-postayla dosya olarak göndermek.</span></div>
-    <div class="notif qz" data-a="0"><span class="q">Antrenmanda ayağı burkulan öğrencinin velisine antrenör e-posta atıyor.</span><span class="small muted">Hangi soru atlanmış?</span><div class="opts four"><button class="opt">Acil mi?</button><button class="opt">Resmî mi?</button><button class="opt">Kaç kişiye?</button><button class="opt">Kayıt gerekli mi?</button></div><span class="fb">Daha uygun: veliyi hemen telefonla aramak.</span></div>
+<section class="slide" data-sec="c" data-notes="Aynı araç, farklı dil. Arkadaşa yazılan mesajla öğretmene yazılan mesajı karşılaştır. Resmî mesajdaki beş parçayı tek tek göster.">
+  <div class="kick">Bölüm 3 · BTY.6.3.3 c</div>
+  <h2>Günlük Mesaj ve Resmî Mesaj</h2>
+  <div class="grid2 fill" style="grid-template-columns:1fr 1.25fr">
+    <div class="card" style="--sc:var(--blue)"><span class="tag">Arkadaşa</span><h3>Günlük mesaj</h3><p class="small">Kısa ve samimidir. Arkadaşlar ve aile arasında kullanılır.</p>
+      <div class="msg out" style="align-self:flex-start;max-width:100%">Selam! Yarın maça geliyor musun?</div></div>
+    <div class="card" style="--sc:var(--green)"><span class="tag">Öğretmene</span><h3>Resmî mesaj</h3><p class="small">Öğretmene, okula ya da bir kuruma yazılır. Kibar, açık ve kurallıdır.</p>
+      <div class="msg out" style="align-self:flex-start;max-width:100%"><u>Merhaba Öğretmenim,</u> <u>ben 6-A'dan Ayşe Kaya.</u> <u>Ödevimi ekte gönderiyorum.</u> <u>Teşekkür ederim.</u></div>
+      <div class="parts"><span>1 · Hitap</span><span>2 · Kendini tanıt</span><span>3 · Konuyu kısaca yaz</span><span>4 · Teşekkür et</span></div></div>
   </div>
 </section>
 
-<section class="slide" data-sec="c" data-notes="Sınıf önce el kaldırarak oylasın, sonra bir öğrenci dokunsun. C'yi de konuş: aşırı süslü, eski dil de uygun değildir; resmî demek anlaşılır ve kibar demektir.">
-  <div class="split">
-    <div class="pollwrap">
-      <div class="poll big qz" data-a="1" style="max-width:820px"><span class="who">SORU</span><span class="q">Ödevini EBA'ya yükleyemedin. Öğretmenine hangi mesajı yazarsın?</span><div class="opts"><button class="opt" style="font-size:23px">A) hocam link bozuk</button><button class="opt" style="font-size:23px">B) Merhaba Hocam, ben 6-A'dan Ayşe Kaya. Bilişim ödevini EBA'ya yüklemeye çalıştım ama bağlantı açılmıyor. Ne yapmamı önerirsiniz? Teşekkürler.</button><button class="opt" style="font-size:23px">C) Saygıdeğer Öğretmenim, arz ederim ki tarafımca ödev yüklenememiştir.</button></div></div>
-    </div>
-    <div class="side">
-      <div class="kick">Soru · BTY.6.3.3 c</div>
-      <h2>Hangi Mesaj Uygun?</h2>
-      <p>Önce el kaldırarak oylayın, sonra şıkkı seçin.</p>
-      <button class="blank block"><span class="ph">Neden B?</span><span class="a">B'de <b>hitap</b>, <b>kim olduğu</b>, <b>sorun</b>, <b>istek</b> ve <b>teşekkür</b> var. A ne olduğunu anlatmıyor. C ise o kadar süslü ki anlaşılması zor. Resmî yazmak, anlaşılır ve kibar yazmaktır.</span></button>
-    </div>
-  </div>
-</section>
-
-<section class="slide" data-sec="c" data-notes="3 Aralık Dünya Engelliler Günü. Her soruda sınıf önce tahmin etsin, sonra bir öğrenci dokunsun. En son 'erişilebilirlik' kavramını aç.">
+<section class="slide" data-sec="c" data-notes="3 Aralık Dünya Engelliler Günü. 'Erişilebilirlik' kavramını tanıt. Kartları okumadan önce 'İşitme engelli bir arkadaşınla nasıl haberleşirsin?' diye sor.">
   <div class="kick">3 Aralık · Dünya Engelliler Günü</div>
   <h2>Herkes İçin İletişim</h2>
-  <div class="polls chatbg" style="grid-template-columns:1fr 1fr;padding:24px;border-radius:22px;border:2.5px solid var(--ink)">
-    <div class="poll qz" data-a="1"><span class="who">SORU 1</span><span class="q">İşitme engelli arkadaşınla uzaktan konuşacaksın. Hangisi uygun?</span><div class="opts"><button class="opt">Sesli telefon görüşmesi</button><button class="opt">Görüntülü arama, işaret diliyle</button><button class="opt">Radyo</button></div><span class="fb">Yazılı mesaj ve altyazı da uygundur.</span></div>
-    <div class="poll qz" data-a="1"><span class="who">SORU 2</span><span class="q">Görme engelli arkadaşına bir haber ileteceksin. Hangisi uygun?</span><div class="opts"><button class="opt">Afiş</button><button class="opt">Sesli mesaj</button><button class="opt">Uzun bir yazı</button></div><span class="fb">Ekranı sesli okuyan programlarla yazılı mesajlar da dinlenebilir.</span></div>
+  <div class="defbox">Bir aracın herkes tarafından kullanılabilmesine <b>erişilebilirlik</b> denir. Doğru aracı seçmek, herkesin iletişime katılmasını sağlar.</div>
+  <div class="grid2 fill">
+    <div class="card" style="--sc:var(--blue)"><span class="tag">İşitme engelli arkadaş için</span><div class="egs big"><span><b>Görüntülü arama:</b> işaret diliyle konuşulur.</span><span><b>Yazılı mesaj:</b> ses gerekmez.</span><span><b>Altyazı:</b> videolar okunarak izlenir.</span></div></div>
+    <div class="card" style="--sc:var(--green)"><span class="tag">Görme engelli arkadaş için</span><div class="egs big"><span><b>Sesli mesaj:</b> mesaj dinlenir.</span><span><b>Telefon görüşmesi:</b> yazı gerekmez.</span><span><b>Ekran okuyucu:</b> telefondaki yazıları sesli okur.</span></div></div>
   </div>
-  <button class="blank block"><span class="ph">Bunun adı ne?</span><span class="a">Bir aracın herkes tarafından kullanılabilmesine <b>erişilebilirlik</b> denir. Doğru araç seçmek, herkesin iletişime katılmasını sağlar.</span></button>
 </section>
 
-<section class="slide" data-sec="d" data-notes="Her e-posta için 'Bu neden mesajla değil de e-postayla gelmiş?' diye sor. Öğrenci etiketi seçip ilgili e-postaya dokunsun. Not: çoğu e-posta hizmeti 13 yaşından küçüklerin kendi başına hesap açmasına izin vermez; bu gelen kutusu temsilîdir, okulda EBA kullanılabilir.">
+<section class="slide" data-sec="d" data-notes="E-postayı mektuba benzeterek anlat: adres zarfın üstüne yazılan adres, internet de postacı. Sonra e-postanın neden hâlâ kullanıldığını kartlarla göster. Not: çoğu e-posta hizmeti 13 yaşından küçüklerin kendi başına hesap açmasına izin vermez; okulda EBA kullanılabilir.">
   <div class="kick">Bölüm 4 · BTY.6.3.3 b</div>
-  <h2>E-posta Neden Hâlâ Kullanılıyor?</h2>
-  <div class="sort" style="gap:16px">
-    <div class="tray" style="min-height:0;padding:12px"><button class="chip" data-k="h">Hesap açma</button><button class="chip" data-k="e">Dosya eki</button><button class="chip" data-k="r">Resmî duyuru</button><button class="chip" data-k="k">Yazışmalar saklanır</button></div>
-    <div class="ibx">
-      <div class="ibx-top"><b>Gelen kutusu</b><span>ayse.kaya@ornekmail.com</span></div>
-      <div class="ibx-row bin" data-k="h"><i style="background:var(--violet)">K</i><div><b>Halk Kütüphanesi</b><span>Üyeliğini tamamlamak için e-posta adresini doğrula</span></div><time>09:12</time><div class="got"></div></div>
-      <div class="ibx-row bin" data-k="e"><i style="background:var(--green)">M</i><div><b>Matematik Olimpiyatı</b><span>Sınav giriş belgen ektedir · giris_belgesi.pdf</span></div><time>Dün</time><div class="got"></div></div>
-      <div class="ibx-row bin" data-k="r"><i style="background:var(--blue)">O</i><div><b>Okul Müdürlüğü</b><span>Bilim Şenliği programı ve görev dağılımı</span></div><time>Pzt</time><div class="got"></div></div>
-      <div class="ibx-row bin" data-k="k"><i style="background:var(--coral)">B</i><div><b>Bilişim Öğretmeni</b><span>Proje ödevi notların ve değerlendirme</span></div><time>28 Eki</time><div class="got"></div></div>
-    </div>
+  <h2>E-posta Nedir?</h2>
+  <div class="defbox"><b>E-posta</b> (elektronik posta), internet üzerinden yazılı mesaj ve dosya göndermemizi sağlayan, <b>farklı zamanlı</b> bir iletişim aracıdır. Mektubun internetteki hâli gibidir: zarfın üstündeki adres yerine <b>e-posta adresi</b>, postacı yerine <b>internet</b> vardır.</div>
+  <div class="grid4 fill">
+    <div class="card"><h3>Dosya eklenir</h3><span class="small muted">Ödev, fotoğraf ya da belge gönderilir.</span></div>
+    <div class="card"><h3>Resmî yazışmada kullanılır</h3><span class="small muted">Okul ve kurumlarla yazışılır.</span></div>
+    <div class="card"><h3>Kayıtlı kalır</h3><span class="small muted">Eski yazışmalara sonra bakılabilir.</span></div>
+    <div class="card"><h3>Hesap açmada istenir</h3><span class="small muted">Birçok uygulama ve site e-posta adresi ister.</span></div>
   </div>
 </section>
 
@@ -887,67 +884,85 @@ td .blank{min-height:56px;padding:6px 18px;font-size:25px;width:100%}
   <h2>E-posta Adresinin Yapısı</h2>
   <div class="addr2"><button class="tap" data-show="ex1" style="--bc:var(--coral)">ayse.kaya</button><button class="tap at" data-show="ex2" style="--bc:var(--mustard)">@</button><button class="tap" data-show="ex3" style="--bc:var(--blue)">ornekmail.com</button></div>
   <div class="explain" style="flex:none">
-    <div id="ex1" style="--bc:var(--coral)"><b>Kullanıcı adı</b><span class="tx">Hesap sahibini gösterir. Aynı hizmette iki kişi aynı kullanıcı adını alamaz.</span></div>
+    <div id="ex1" style="--bc:var(--coral)"><b>Kullanıcı adı</b><span class="tx">Hesap sahibini gösterir. Boşluk ve Türkçe karakter (ç, ğ, ı, ö, ş, ü) kullanılmaz.</span></div>
     <div id="ex2" style="--bc:var(--mustard)"><b>@ işareti</b><span class="tx">Kullanıcı adını alan adından ayırır. Türkçede "et" diye okunur.</span></div>
-    <div id="ex3" style="--bc:var(--blue)"><b>Alan adı</b><span class="tx">Hesabın bağlı olduğu hizmeti ya da kurumu gösterir. <b class="k">k12.tr</b> okulları, <b class="k">gov.tr</b> devlet kurumlarını gösterir.</span></div>
+    <div id="ex3" style="--bc:var(--blue)"><b>Alan adı</b><span class="tx">Hesabın bağlı olduğu hizmeti ya da kurumu gösterir. Örneğin <b class="k">k12.tr</b> ile biten adresler okullara aittir.</span></div>
   </div>
   <div class="poll qz inline" data-a="1"><span class="q">Hangisi çalışır?</span><div class="opts"><button class="opt mono">ayşe kaya@ornekmail.com</button><button class="opt mono">ayse.kaya@ornekmail.com</button><button class="opt mono">ayse.kaya.ornekmail.com</button></div><span class="fb">İlkinde boşluk ve "ş" var; çoğu hizmet bunları kabul etmez. Sonuncusunda @ yok.</span></div>
 </section>
 
-<section class="slide" data-sec="d" data-notes="Sağdaki etiketi seç, pencerede doğru satıra dokun. Asıl düşündüren Bilgi ile Gizli farkı: Bilgi'deki adresi herkes görür, Gizli'dekini kimse görmez. Çizim temsilîdir; Gmail, Outlook ve EBA'da alanların adı biraz farklı görünebilir (Bilgi = Cc, Gizli = Bcc).">
-  <div class="kick">Etkinlik · BTY.6.3.3 b</div>
-  <h2>Alanları Yerine Yerleştir</h2>
-  <div class="mailx2 sort">
+<section class="slide" data-sec="d" data-notes="E-posta penceresindeki alanları sırayla anlat. Bilgi ile Gizli farkını vurgula: Bilgi'deki adresi herkes görür, Gizli'dekini kimse görmez. Çizim temsilîdir; Gmail, Outlook ve EBA'da alanların adı biraz farklı olabilir (Bilgi = Cc, Gizli = Bcc). Mümkünse tahtada gerçek bir e-posta penceresi de aç.">
+  <div class="kick">Bölüm 4 · BTY.6.3.3 b</div>
+  <h2>E-posta Penceresinin Alanları</h2>
+  <div class="mailx2" style="grid-template-columns:1fr 1fr">
     <div class="mw">
       <div class="mtop">Yeni ileti <i>temsilî çizim</i></div>
-      <div class="f"><div class="bin" data-k="kime"><div class="got"></div></div><span class="d"><code>robotik.kulubu@ornekmail.com</code></span></div>
-      <div class="f"><div class="bin" data-k="bilgi"><div class="got"></div></div><span class="d"><code>veli.kaya@ornekmail.com</code> <span class="muted">(herkes görür)</span></span></div>
-      <div class="f"><div class="bin" data-k="gizli"><div class="got"></div></div><span class="d"><code>danisman.ogretmen@ornekmail.com</code> <span class="muted">(kimse görmez)</span></span></div>
-      <div class="f"><div class="bin" data-k="konu"><div class="got"></div></div><span class="d"><code>Robotik kulübü başvurusu · Ayşe Kaya</code></span></div>
-      <div class="f"><div class="bin" data-k="ek"><div class="got"></div></div><span class="d"><code>basvuru_formu.pdf</code></span></div>
-      <div class="body">Merhaba Hocam, robotik kulübüne katılmak istiyorum. Başvuru formum ektedir. Teşekkür ederim.<br>Ayşe Kaya, 6-A</div>
+      <div class="f fx"><span class="lab">Kime</span><code>ogretmen@ornekmail.com</code></div>
+      <div class="f fx"><span class="lab">Bilgi</span><code>veli.kaya@ornekmail.com</code></div>
+      <div class="f fx"><span class="lab">Gizli</span><span class="muted">(boş)</span></div>
+      <div class="f fx"><span class="lab">Konu</span><code>Bilişim ödevi · Ayşe Kaya</code></div>
+      <div class="f fx"><span class="lab">Ek</span><code>odev.docx</code></div>
+      <div class="body">Merhaba Öğretmenim,<br>Bilişim ödevimi ekte gönderiyorum.<br>Teşekkür ederim.<br>Ayşe Kaya, 6-A</div>
     </div>
-    <div class="side-tray"><span class="hintline">Etiketi seç, satıra dokun</span><div class="tray"><button class="chip" data-k="kime">Kime</button><button class="chip" data-k="bilgi">Bilgi</button><button class="chip" data-k="gizli">Gizli</button><button class="chip" data-k="konu">Konu</button><button class="chip" data-k="ek">Ek</button></div></div>
+    <div class="fields">
+      <div><b>Kime</b>Mesajın asıl alıcısının adresi.</div>
+      <div><b>Bilgi</b>Haberi olsun istenen kişi. Bütün alıcılar bu adresi görür.</div>
+      <div><b>Gizli</b>Eklenen kişi diğer alıcılara görünmez.</div>
+      <div><b>Konu</b>E-postanın kısa başlığı. Açmadan neyle ilgili olduğu anlaşılır.</div>
+      <div><b>Ek</b>Dosya, fotoğraf ya da belge eklenir. Ataş simgesiyle gösterilir.</div>
+    </div>
   </div>
 </section>
 
-<section class="slide" data-sec="d" data-notes="Gerçek hayatta çok yapılan bir hata. Bir düğmeye dokununca cevabın kime gideceği görünür. Yanıtla: yalnızca gönderene. Tümünü yanıtla: bütün alıcılara. İlet: başka birine.">
+<section class="slide" data-sec="d" data-notes="Gelen bir e-postada üç düğme var. Örnek: öğretmen bütün sınıfa 'Yarın kitaplarınızı getirin' yazdı. 'Teşekkürler' demek isteyen öğrenci Tümünü yanıtla'ya basarsa cevabı 30 kişiye gider.">
   <div class="kick">Bölüm 4 · BTY.6.3.3 b</div>
-  <h2>Yanıtla mı, Tümünü Yanıtla mı?</h2>
-  <div class="grid2 fill" style="grid-template-columns:1.15fr 1fr;align-items:start">
-    <div class="inbox qz" data-a="0" data-fx="cr1">
-      <div class="f"><span>Kimden</span>Öğretmen</div>
-      <div class="f"><span>Kime</span>6-A sınıfındaki 30 öğrenci</div>
-      <div class="f"><span>Konu</span>Yarın kütüphane ziyareti</div>
-      <div class="body">Merhaba çocuklar, yarın 3. derste okul kütüphanesinde buluşuyoruz.<br><br><b>Sen "Teşekkürler" demek istiyorsun. Hangisine basarsın?</b></div>
-      <div class="acts"><button class="act" data-cls="one" data-fb="Cevabın yalnızca öğretmene gider. Doğru seçim.">Yanıtla</button><button class="act" data-cls="all" data-fb="Cevabın 30 kişinin hepsine gider ve gereksiz kalabalık yapar.">Tümünü yanıtla</button><button class="act" data-fb="İlet, e-postayı listede olmayan başka birine göndermek içindir.">İlet</button></div>
+  <h2>Yanıtla, Tümünü Yanıtla ve İlet</h2>
+  <p class="lead">Öğretmen bütün sınıfa "Yarın kitaplarınızı getirin." diye e-posta gönderdi. Cevap verirken hangi düğmeye basmalısın?</p>
+  <div class="grid3 fill">
+    <div class="card" style="--sc:var(--green)"><span class="tag">Yanıtla</span><h3>Yalnızca gönderene</h3><span class="small">Cevap sadece öğretmene gider.</span><div class="dots"><i class="on"></i></div><span class="ex">"Teşekkürler öğretmenim" demek için <b>bunu</b> kullan.</span></div>
+    <div class="card" style="--sc:var(--bad)"><span class="tag">Tümünü yanıtla</span><h3>Herkese</h3><span class="small">Cevap öğretmene ve sınıftaki 30 kişinin hepsine gider.</span><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><span class="ex">Herkesi ilgilendiren bir şey yoksa kullanma.</span></div>
+    <div class="card" style="--sc:var(--blue)"><span class="tag">İlet</span><h3>Başka birine</h3><span class="small">E-posta listede olmayan başka birine gönderilir.</span><div class="dots"><i class="on"></i></div><span class="ex">Örneğin e-postayı velinle paylaşmak için.</span></div>
+  </div>
+</section>
+
+<section class="slide" data-sec="d" data-notes="Düzgün bir e-postanın beş parçası. Soldaki e-postada her parçayı göster, sağdaki listeyle eşleştir. Bir sonraki slaytta öğrenciler bu kurallara uymayan bir e-postadaki hataları bulacak.">
+  <div class="kick">Bölüm 4 · BTY.6.3.3 b</div>
+  <h2>E-posta Yazma Kuralları</h2>
+  <div class="grid2 fill" style="grid-template-columns:1fr 1fr">
+    <div class="mw">
+      <div class="mtop">Örnek e-posta</div>
+      <div class="f fx"><span class="lab">Kime</span><code>ogretmen@ornekmail.com</code><i class="pin">1</i></div>
+      <div class="f fx"><span class="lab">Konu</span><code>Bilişim ödevi · Ayşe Kaya</code><i class="pin">2</i></div>
+      <div class="body"><span class="hl2">Merhaba Öğretmenim,<i class="pin">3</i></span><br>Bilişim ödevimi ekte gönderiyorum.<br>Teşekkür ederim.<br><span class="hl2">Ayşe Kaya, 6-A<i class="pin">3</i></span></div>
+      <div class="f fx" style="border-top:1.5px solid var(--line);border-bottom:0"><span class="lab">Ek</span><code>odev.docx</code><i class="pin">4</i></div>
     </div>
-    <div style="display:flex;flex-direction:column;gap:18px">
-      <span class="hintline">Cevabın kime gidiyor?</span>
-      <div class="crowd" id="cr1"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <div class="fbx" id="cr1-fb"></div>
+    <div class="rules">
+      <div><i>1</i><span><b>Adres doğru olmalı.</b> Tek harf hatası e-postayı başkasına gönderir.</span></div>
+      <div><i>2</i><span><b>Konu yazılmalı.</b> Kısa ve açık bir başlık seçilir.</span></div>
+      <div><i>3</i><span><b>Hitap ve imza olmalı.</b> "Merhaba" ile başlanır, adla bitirilir.</span></div>
+      <div><i>4</i><span><b>Ek unutulmamalı.</b> "Ektedir" yazdıysan dosyayı ekle.</span></div>
+      <div><i>5</i><span><b>Dil kibar olmalı.</b> Yazım kurallarına uyulur, tamamı büyük harfle yazılmaz.</span></div>
     </div>
   </div>
 </section>
 
-<section class="slide" data-sec="d" data-notes="Göndermeden önce yapılan kontrollerin uygulaması. Altı hata var: konu boş, selamlama yok ve küçük harfle başlanmış, yazım hatası, büyük harf ve emir tonu, 'ektedir' denmiş ama ek yok, imza yok. Boş alanlara da dokunulabilir. Öğrencileri tahtaya kaldır.">
-  <div class="kick">Etkinlik · Göndermeden önce kontrol</div>
-  <h2>Bu E-postadaki Altı Hatayı Bul</h2>
+<section class="slide" data-sec="d" data-notes="Bölümün etkinliği. Öğrenciler bir önceki slayttaki kurallara uymayan yerlere dokunsun. Beş hata: konu boş, hitap yok, tamamı büyük harf, ek yok, imza yok. Boş alanlara da dokunulabilir.">
+  <div class="kick">Etkinlik · BTY.6.3.3 b</div>
+  <h2>Bu E-postadaki Beş Hatayı Bul</h2>
   <div class="grid2 fill" style="grid-template-columns:1.05fr 1fr">
     <div class="hunt" style="--bc:var(--bad)">
-      <div class="f"><span>Kime</span>robotik.kulubu@ornekmail.com</div>
+      <div class="f"><span>Kime</span>ogretmen@ornekmail.com</div>
       <div class="f"><span>Konu</span><span class="hot empty" data-n="1" data-clue="h1"></span></div>
-      <div class="f"><span>Ek</span><span class="hot empty" data-n="5" data-clue="h5"></span></div>
-      <div class="body"><span class="hot" data-n="2" data-clue="h2">hocam</span> robotik kulübüne <span class="hot" data-n="3" data-clue="h3">yazılcam</span> başvuru formu ektedir <span class="hot" data-n="4" data-clue="h4">BAKARSINIZ</span><br><span class="hot empty sig" data-n="6" data-clue="h6"></span></div>
+      <div class="f"><span>Ek</span><span class="hot empty" data-n="4" data-clue="h4"></span></div>
+      <div class="body"><span class="hot" data-n="2" data-clue="h2">hocam</span> ödev ektedir <span class="hot" data-n="3" data-clue="h3">BAKARSINIZ</span><br><span class="hot empty sig" data-n="5" data-clue="h5"></span></div>
     </div>
     <div class="clues">
-      <div class="counter"><small>BULUNAN HATA</small><span>0 / 6</span></div>
-      <div class="clue" id="h1"><i>1</i><span><b>Konu</b> boş. Alıcı, açmadan neyle ilgili olduğunu anlayamaz.</span></div>
-      <div class="clue" id="h2"><i>2</i><span><b>Hitap</b> yok, küçük harfle başlanmış. Doğrusu: "Merhaba Hocam,"</span></div>
-      <div class="clue" id="h3"><i>3</i><span><b>Yazım</b> hatası. Doğrusu: "yazılacağım".</span></div>
-      <div class="clue" id="h4"><i>4</i><span><b>Dil:</b> büyük harf bağırmak gibi okunur, emir tonu da kaba. "Bakabilir misiniz?"</span></div>
-      <div class="clue" id="h5"><i>5</i><span><b>Ek</b> yok. "Ektedir" yazılmış ama dosya eklenmemiş.</span></div>
-      <div class="clue" id="h6"><i>6</i><span><b>İmza</b> yok. Gönderenin kim olduğu belli değil.</span></div>
+      <div class="counter"><small>BULUNAN HATA</small><span>0 / 5</span></div>
+      <div class="clue" id="h1"><i>1</i><span><b>Konu</b> boş. Öğretmen, açmadan neyle ilgili olduğunu anlayamaz.</span></div>
+      <div class="clue" id="h2"><i>2</i><span><b>Hitap</b> düzgün değil. Doğrusu: "Merhaba Öğretmenim,"</span></div>
+      <div class="clue" id="h3"><i>3</i><span><b>Dil:</b> tamamı büyük harf bağırmak gibi okunur.</span></div>
+      <div class="clue" id="h4"><i>4</i><span><b>Ek</b> yok. "Ektedir" yazılmış ama dosya eklenmemiş.</span></div>
+      <div class="clue" id="h5"><i>5</i><span><b>İmza</b> yok. Gönderenin kim olduğu belli değil.</span></div>
     </div>
   </div>
 </section>
@@ -975,32 +990,23 @@ td .blank{min-height:56px;padding:6px 18px;font-size:25px;width:100%}
   <div class="kick">Anket 1 · Bileşenler ve sınıflandırma</div>
   <h2>Doğru Şıkkı Seçin</h2>
   <div class="polls chatbg">
-    <div class="poll qz" data-a="1"><span class="who">ANKET · 1</span><span class="q">Gruptaki mesajın yüzlerce mesaj arasında gözden kaçması hangi bileşendir?</span><div class="opts"><button class="opt">Kanal</button><button class="opt">Gürültü</button><button class="opt">Geri bildirim</button></div></div>
-    <div class="poll qz" data-a="1"><span class="who">ANKET · 2</span><span class="q">"Tamam" yerine "k" yazınca arkadaşının kırılması hangi gürültü türüdür?</span><div class="opts"><button class="opt">Teknik gürültü</button><button class="opt">Anlam gürültüsü</button><button class="opt">Gürültü değildir</button></div></div>
-    <div class="poll qz" data-a="1"><span class="who">ANKET · 3</span><span class="q">Hangisi farklı zamanlı iletişime örnektir?</span><div class="opts"><button class="opt">Telsiz konuşması</button><button class="opt">Foruma ertesi gün gelen cevap</button><button class="opt">Görüntülü arama</button></div></div>
-    <div class="poll qz" data-a="1"><span class="who">ANKET · 4</span><span class="q">Bir YouTube videosu kapsamına göre hangi gruptadır?</span><div class="opts"><button class="opt">Kişisel iletişim</button><button class="opt">Kitle iletişimi</button><button class="opt">Sesli iletişim</button></div></div>
+    <div class="poll qz" data-a="1"><span class="who">ANKET · 1</span><span class="q">Mesajı yazıp gönderen kişiye ne denir?</span><div class="opts"><button class="opt">Alıcı</button><button class="opt">Gönderici</button><button class="opt">Kanal</button></div></div><div class="poll qz" data-a="1"><span class="who">ANKET · 2</span><span class="q">Telefonda konuşurken hattın cızırdaması hangisidir?</span><div class="opts"><button class="opt">Geri bildirim</button><button class="opt">Gürültü</button><button class="opt">Mesaj</button></div></div><div class="poll qz" data-a="2"><span class="who">ANKET · 3</span><span class="q">Hangisi eş zamanlı iletişimdir?</span><div class="opts"><button class="opt">E-posta</button><button class="opt">Mektup</button><button class="opt">Görüntülü arama</button></div></div><div class="poll qz" data-a="1"><span class="who">ANKET · 4</span><span class="q">Televizyondaki haber yayını kapsamına göre hangisidir?</span><div class="opts"><button class="opt">Kişisel iletişim</button><button class="opt">Kitle iletişimi</button><button class="opt">Yazılı iletişim</button></div></div>
   </div>
 </section>
 
-<section class="slide" data-sec="lab" data-notes="Şıkka dokununca doğruysa yeşil, yanlışsa kırmızı olur ve doğru şık gösterilir.">
+<section class="slide" data-sec="lab" data-notes="Şıkka dokununca doğruysa yeşil, yanlışsa kırmızı olur ve doğru şık gösterilir. Önce sınıf oylasın, sonra bir öğrenci tahtada dokunsun.">
   <div class="kick">Anket 2 · Araç seçimi</div>
   <h2>Doğru Şıkkı Seçin</h2>
   <div class="polls chatbg">
-    <div class="poll qz" data-a="1"><span class="who">ANKET · 5</span><span class="q">Robotik kulübüne başvuru formu göndermek için en uygun araç hangisidir?</span><div class="opts"><button class="opt">Sesli mesaj</button><button class="opt">E-posta</button><button class="opt">Telefon araması</button></div></div>
-    <div class="poll qz" data-a="0"><span class="who">ANKET · 6</span><span class="q">Dört kişi grup ödevini akşam birlikte planlayacak. Hangisi uygundur?</span><div class="opts"><button class="opt">Görüntülü grup görüşmesi</button><button class="opt">Mektup</button><button class="opt">Herkesin ayrı e-posta yazması</button></div></div>
-    <div class="poll qz" data-a="1"><span class="who">ANKET · 7</span><span class="q">Ödevi teslim ettiğini kanıtlaman gerekiyorsa hangi soru öne çıkar?</span><div class="opts"><button class="opt">Acil mi?</button><button class="opt">Kayıt gerekli mi?</button><button class="opt">Kaç kişiye?</button></div></div>
-    <div class="poll qz" data-a="1"><span class="who">ANKET · 8</span><span class="q">Servis şoförü 30 veliye "15 dakika gecikeceğim" diyecek. En uygun yol hangisi?</span><div class="opts"><button class="opt">Velileri tek tek aramak</button><button class="opt">Servis grubuna tek mesaj</button><button class="opt">Her veliye ayrı e-posta</button></div></div>
+    <div class="poll qz" data-a="1"><span class="who">ANKET · 5</span><span class="q">Okulda hastalandın, annene hemen haber vereceksin. En uygun araç?</span><div class="opts"><button class="opt">E-posta</button><button class="opt">Telefonla aramak</button><button class="opt">Mektup</button></div></div><div class="poll qz" data-a="0"><span class="who">ANKET · 6</span><span class="q">Öğretmenine ödev dosyanı göndereceksin. En uygun araç?</span><div class="opts"><button class="opt">E-posta</button><button class="opt">Telefon araması</button><button class="opt">Sesli mesaj</button></div></div><div class="poll qz" data-a="1"><span class="who">ANKET · 7</span><span class="q">Bütün okula duyuru yapılacak. Hangisi uygun?</span><div class="opts"><button class="opt">Herkese tek tek mesaj</button><button class="opt">Okulun web sitesi</button><button class="opt">Telefon araması</button></div></div><div class="poll qz" data-a="1"><span class="who">ANKET · 8</span><span class="q">Öğretmene yazılan bir mesaja en uygun başlangıç hangisi?</span><div class="opts"><button class="opt">hocam</button><button class="opt">Merhaba Öğretmenim,</button><button class="opt">SELAM</button></div></div>
   </div>
 </section>
 
-<section class="slide" data-sec="lab" data-notes="Şıkka dokununca doğruysa yeşil, yanlışsa kırmızı olur ve doğru şık gösterilir.">
+<section class="slide" data-sec="lab" data-notes="Şıkka dokununca doğruysa yeşil, yanlışsa kırmızı olur ve doğru şık gösterilir. Önce sınıf oylasın, sonra bir öğrenci tahtada dokunsun.">
   <div class="kick">Anket 3 · E-posta</div>
   <h2>Doğru Şıkkı Seçin</h2>
   <div class="polls chatbg">
-    <div class="poll qz" data-a="0"><span class="who">ANKET · 9</span><span class="q">Alan adı "k12.tr" ile biten bir adres neye aittir?</span><div class="opts"><button class="opt">Bir okula</button><button class="opt">Bir oyun şirketine</button><button class="opt">Bir bakanlığa</button></div></div>
-    <div class="poll qz" data-a="1"><span class="who">ANKET · 10</span><span class="q">Toplu e-postada yalnızca gönderene cevap vermek için hangisi seçilir?</span><div class="opts"><button class="opt">Tümünü yanıtla</button><button class="opt">Yanıtla</button><button class="opt">İlet</button></div></div>
-    <div class="poll qz" data-a="1"><span class="who">ANKET · 11</span><span class="q">Hangisi öğretmene yazılan bir e-postaya uygun bir başlangıçtır?</span><div class="opts"><button class="opt">hocam</button><button class="opt">Merhaba Hocam,</button><button class="opt">SELAM</button></div></div>
-    <div class="poll qz" data-a="1"><span class="who">ANKET · 12</span><span class="q">E-postana "Formum ektedir." yazdın. Göndermeden önce neyi kontrol edersin?</span><div class="opts"><button class="opt">Yazının rengini</button><button class="opt">Dosyanın gerçekten eklendiğini</button><button class="opt">Saatin kaç olduğunu</button></div></div>
+    <div class="poll qz" data-a="1"><span class="who">ANKET · 9</span><span class="q">Hangisi geçerli bir e-posta adresidir?</span><div class="opts"><button class="opt mono">ayşe kaya@ornekmail.com</button><button class="opt mono">ayse.kaya@ornekmail.com</button><button class="opt mono">ayse.kaya.ornekmail.com</button></div></div><div class="poll qz" data-a="1"><span class="who">ANKET · 10</span><span class="q">E-postanın kısa başlığı hangi alana yazılır?</span><div class="opts"><button class="opt">Kime</button><button class="opt">Konu</button><button class="opt">Ek</button></div></div><div class="poll qz" data-a="1"><span class="who">ANKET · 11</span><span class="q">Toplu e-postada yalnızca gönderene cevap vermek için hangisi seçilir?</span><div class="opts"><button class="opt">Tümünü yanıtla</button><button class="opt">Yanıtla</button><button class="opt">İlet</button></div></div><div class="poll qz" data-a="1"><span class="who">ANKET · 12</span><span class="q">E-postana "Ödevim ektedir." yazdın. Göndermeden önce neyi kontrol edersin?</span><div class="opts"><button class="opt">Yazının rengini</button><button class="opt">Dosyanın gerçekten eklendiğini</button><button class="opt">Saatin kaç olduğunu</button></div></div>
   </div>
 </section>
 
