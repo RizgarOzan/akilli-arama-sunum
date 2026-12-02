@@ -1,15 +1,18 @@
-# Akıllı Arama Sunumu
+# Bilişim Dersi Sunumları
 
-6. sınıf Bilişim Teknolojileri ve Yazılım dersi, 3. tema, BTY.6.3.1 (İnternet ile amacına uygun olarak çalışabilme) için hazırladığım ders materyali.
+6. sınıf Bilişim Teknolojileri ve Yazılım dersi, 3. tema (Bilgisayar Ağları ve İletişim) için hazırladığım ders materyalleri.
 
-**Sunumu aç:** https://rizgarozan.github.io/akilli-arama-sunum/
+**İletişim Teknolojileri (11. hafta, BTY.6.3.2 ve BTY.6.3.3):** https://rizgarozan.github.io/akilli-arama-sunum/
 
-**Etkileşimli sayfa:** https://rizgarozan.github.io/akilli-arama-sunum/sayfa.html
+**Akıllı Arama (10. hafta, BTY.6.3.1):** https://rizgarozan.github.io/akilli-arama-sunum/akilli-arama.html
+
+**Akıllı Arama etkileşimli sayfa:** https://rizgarozan.github.io/akilli-arama-sunum/sayfa.html
 
 ## Sunumu kullanma
 
-- Soru kutusuna dokununca cevap açılır.
+- Soru kutusuna, karta ya da sohbet ekranına dokununca sıradaki cevap ya da mesaj açılır.
 - Boşluk tuşu, sağ ok ya da sunum kumandası önce cevapları açar, sonra sonraki slayta geçer. Sol ok geri gider.
+- Etkinliklerde önce karta, sonra doğru kutuya dokunulur.
 - N: öğretmen notları, F: tam ekran.
 - Alttaki ↺ Sıfırla düğmesi bütün cevapları kapatır.
 
