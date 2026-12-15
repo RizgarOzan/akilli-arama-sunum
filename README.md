@@ -2,7 +2,7 @@
 
 6. sınıf Bilişim Teknolojileri ve Yazılım dersi, 3. tema (Bilgisayar Ağları ve İletişim) için hazırladığım ders materyalleri.
 
-**Siber Kalkan: Güvenli Siber Ortam (13. hafta, BTY.6.4.3):** https://rizgarozan.github.io/akilli-arama-sunum/siber-kalkan.html
+**Siber Kalkan: Güvenli Siber Ortam ve Lisans Türleri (13. hafta, BTY.6.4.3 ve BTY.6.4.4):** https://rizgarozan.github.io/akilli-arama-sunum/siber-kalkan.html
 
 **İletişim Teknolojileri (11. hafta, BTY.6.3.2 ve BTY.6.3.3):** https://rizgarozan.github.io/akilli-arama-sunum/
 

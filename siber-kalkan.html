@@ -972,6 +972,51 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
 .notes{background:var(--lime)}
 
 .case{margin-top:22px}
+/* seviye 5 */
+:root{--pink:#c81d6a;--pink-soft:#ffdbea}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--pink:#ff7ab3;--pink-soft:#45152c}}
+:root[data-theme="dark"]{--pink:#ff7ab3;--pink-soft:#45152c}
+.slide[data-sec="e"]{--sc:var(--pink);--sc-soft:var(--pink-soft)}
+.slide.level[data-sec="e"] .lv{color:#ff7ab3}
+.inst{background:var(--surface);border:3px solid var(--ink);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;box-shadow:8px 8px 0 var(--sc)}
+.inst .ih{background:var(--ink);color:var(--paper);padding:10px 18px;font-weight:700;font-size:20px}
+.inst .ib{padding:16px 22px;display:flex;flex-direction:column;gap:8px;font-size:21px}
+.inst .ib>b{font-family:var(--f-display);font-size:28px}
+.inst .ihl{border-radius:6px;padding:4px 8px;margin:0;border:2px dashed transparent}
+.inst .ihl:hover{border-color:var(--sc)}
+.inst .ihl.shown{background:var(--bad-soft);border:2px solid var(--bad)}
+.inst .ik{display:flex;gap:12px;align-items:center;font-weight:700;margin-top:6px}
+.inst .bx2{width:28px;height:28px;border:3px solid var(--ink);border-radius:6px}
+.ixs{display:flex;flex-direction:column;gap:6px;padding:0 22px 16px}
+.ixs span{display:none;background:var(--sc-soft);border-left:6px solid var(--sc);border-radius:6px;padding:6px 12px;font-size:20px}
+.ixs span.on{display:block;animation:pop .35s}
+.lic{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;flex:1;min-height:0}
+.lic .card{padding:18px;gap:10px}
+.lic h3{font-size:28px;line-height:1.1}
+.lt{font-size:26px}
+.lt th{text-align:center}.lt td{text-align:center}.lt td:first-child{text-align:left}
+.yn{display:inline-block;min-width:150px;min-height:44px;border:2.5px dashed var(--line);border-radius:8px;padding:4px 12px;color:transparent;font-weight:700;cursor:pointer;position:relative}
+.yn::before{content:"?";position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);font-family:var(--f-display)}
+.yn.shown{color:inherit;border-style:solid}.yn.shown::before{content:none}
+.yn.shown.y{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.yn.shown.n{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.yn.shown.m{background:var(--mustard-soft);border-color:var(--mustard);color:var(--mustard)}
+.ccw{display:grid;grid-template-columns:1fr 1fr;gap:30px;flex:1;min-height:0}
+.ccbtns{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ccb{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;border:3px solid var(--ink);border-radius:12px;padding:16px 20px;background:var(--surface);box-shadow:5px 5px 0 var(--line)}
+.ccb b{font-family:var(--f-display);font-size:46px;line-height:1}
+.ccb span{font-size:24px;font-weight:700}.ccb small{font-size:18px;color:var(--muted)}
+.ccb.on{background:var(--sc);color:#fff;box-shadow:5px 5px 0 var(--ink)}.ccb.on small{color:rgba(255,255,255,.85)}
+.ccb.lock{cursor:default}
+.ccb.off{opacity:.35}
+.ccout{background:#0d1024;color:#fff;border-radius:14px;padding:28px 32px;display:flex;flex-direction:column;gap:18px;box-shadow:8px 8px 0 var(--sc)}
+.ccname{font-family:var(--f-display);font-weight:700;font-size:64px;color:var(--lime)}
+.ccout p{font-size:26px;line-height:1.45}
+.ccq{margin-top:auto;background:rgba(255,255,255,.1);border-radius:10px;padding:14px 18px;font-size:23px;display:flex;flex-direction:column;gap:6px}
+.ccq span.ok{color:#45d69c;font-weight:700}.ccq span.no{color:#ff8aa0;font-weight:700}
+.pirate{margin:10px 18px 20px;background:linear-gradient(135deg,#ff3d6e,#ff9a3d);color:#fff;border-radius:10px;padding:24px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.pirate b{font-family:var(--f-display);font-size:34px}
+.pirate .dlb{background:#fff;color:#c81d6a;font-weight:700;border-radius:8px;padding:10px 24px;font-size:24px;animation:blink 1s steps(1) infinite}
 </style>
 
 <div class="deck">
@@ -979,8 +1024,8 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
 <div class="stage" id="stage">
 
 <!-- 1 KAPAK -->
-<section class="slide cover" data-sec="giris" data-notes="Kazanım: BTY.6.4.3 Siber ortamda güvenlik önlemlerini yönetebilme (a risk, b önlem, c bilgi güvenliğinin bileşenleri, ç değerlendirme). Önerilen akış: 1. ders Seviye 1-3 (riskler, önlemler, bileşenler), 2. ders Seviye 4 (vaka ve hikâye) ve takım düellosu. Alttaki Mavi/Turuncu puanlar bütün ders boyunca takım yarışması için. Boşluk tuşu ya da kumanda sıradaki cevabı açar, açılacak bir şey yoksa ileri geçer.">
-  <div class="meta">6. sınıf · Bilişim Teknolojileri ve Yazılım · BTY.6.4.3</div>
+<section class="slide cover" data-sec="giris" data-notes="Kazanım: BTY.6.4.3 Siber ortamda güvenlik önlemlerini yönetebilme (a risk, b önlem, c bilgi güvenliğinin bileşenleri, ç değerlendirme). Kazanım 2: BTY.6.4.4 Kullanım haklarına göre lisans türlerini karşılaştırabilme (Seviye 5). Önerilen akış: 1. ders Seviye 1-3 (riskler, önlemler, bileşenler), 2. ders Seviye 4-5 (vaka, hikâye, lisanslar) ve takım düellosu. Alttaki Mavi/Turuncu puanlar bütün ders boyunca takım yarışması için. Boşluk tuşu ya da kumanda sıradaki cevabı açar, açılacak bir şey yoksa ileri geçer.">
+  <div class="meta">6. sınıf · Bilişim Teknolojileri ve Yazılım · BTY.6.4.3 · BTY.6.4.4</div>
   <h1>Siber<br><em>Kalkan</em></h1>
   <p class="sub">Siber ortamdaki riskleri tanı, önlemini al, bilgini koru.</p>
   <svg class="bigshield" viewBox="0 0 200 240" aria-hidden="true"><defs><clipPath id="shc"><path d="M100 8 20 38v70c0 58 34 98 80 122 46-24 80-64 80-122V38z"/></clipPath></defs><path d="M100 8 20 38v70c0 58 34 98 80 122 46-24 80-64 80-122V38z" fill="#2448ff" stroke="#fff" stroke-width="6"/><g clip-path="url(#shc)"><rect class="scan" x="0" y="0" width="200" height="16" fill="#b7f22e" opacity=".55"/></g><rect x="70" y="104" width="60" height="50" rx="8" fill="#b7f22e"/><path d="M80 104V88a20 20 0 0 1 40 0v16" fill="none" stroke="#b7f22e" stroke-width="10"/><circle cx="100" cy="126" r="7" fill="#0b1030"/><rect x="97" y="128" width="6" height="14" rx="3" fill="#0b1030"/></svg>
@@ -1007,10 +1052,10 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
 <!-- 3 SEVİYE 1 -->
 <section class="slide level" data-sec="a" data-notes="BTY.6.4.3 a) Siber ortamda güvenlik risklerini belirler. Yaklaşık 12 dakika.">
   <span class="big2">1</span>
-  <div class="lv">SEVİYE 1 / 4</div>
+  <div class="lv">SEVİYE 1 / 5</div>
   <h2>Riskleri Tanı</h2>
   <div class="kz">BTY.6.4.3 a · Siber ortamda güvenlik risklerini belirler.</div>
-  <div class="dots"><i class="on"></i><i></i><i></i><i></i></div>
+  <div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i></div>
   <div class="go">▶ BAŞLA</div>
 </section>
 
@@ -1072,10 +1117,10 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
 <!-- 7 SEVİYE 2 -->
 <section class="slide level" data-sec="b" data-notes="BTY.6.4.3 b) Siber ortamda güvenlik önlemlerini belirler. Yaklaşık 20 dakika.">
   <span class="big2">2</span>
-  <div class="lv">SEVİYE 2 / 4</div>
+  <div class="lv">SEVİYE 2 / 5</div>
   <h2>Önlemini Al</h2>
   <div class="kz">BTY.6.4.3 b · Siber ortamda güvenlik önlemlerini belirler.</div>
-  <div class="dots"><i class="on"></i><i class="on"></i><i></i><i></i></div>
+  <div class="dots"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
   <div class="go">▶ BAŞLA</div>
 </section>
 
@@ -1196,10 +1241,10 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
 <!-- 15 SEVİYE 3 -->
 <section class="slide level" data-sec="c" data-notes="BTY.6.4.3 c) Siber ortamda bilgi güvenliğinin temel bileşenlerini ayırt eder. Yaklaşık 10 dakika.">
   <span class="big2">3</span>
-  <div class="lv">SEVİYE 3 / 4</div>
+  <div class="lv">SEVİYE 3 / 5</div>
   <h2>Bilgiyi Koru</h2>
   <div class="kz">BTY.6.4.3 c · Siber ortamda bilgi güvenliğinin temel bileşenlerini ayırt eder.</div>
-  <div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+  <div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
   <div class="go">▶ BAŞLA</div>
 </section>
 
@@ -1232,10 +1277,10 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
 <!-- 18 SEVİYE 4 -->
 <section class="slide level" data-sec="d" data-notes="BTY.6.4.3 ç) Siber ortamdaki örnek bir durumu güvenlik önlemleri açısından değerlendirir. 2. dersin başına alınabilir.">
   <span class="big2">4</span>
-  <div class="lv">SEVİYE 4 / 4</div>
+  <div class="lv">SEVİYE 4 / 5</div>
   <h2>Durumu Değerlendir</h2>
   <div class="kz">BTY.6.4.3 ç · Siber ortamdaki örnek bir durumu güvenlik önlemleri açısından değerlendirir.</div>
-  <div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+  <div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
   <div class="go">▶ BAŞLA</div>
 </section>
 
@@ -1261,15 +1306,131 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
   </div>
 </section>
 
+
+<!-- L0 SEVİYE 5 -->
+<section class="slide level" data-sec="e" data-notes="BTY.6.4.4 Kullanım haklarına göre lisans türlerini karşılaştırabilme (a özellikler, b benzerlikler, c farklılıklar). Yaklaşık 20 dakika, 2. derste.">
+  <span class="big2">5</span>
+  <div class="lv">SEVİYE 5 / 5</div>
+  <h2>Kullanım Hakkını Bil</h2>
+  <div class="kz">BTY.6.4.4 · Kullanım haklarına göre lisans türlerini karşılaştırır.</div>
+  <div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+  <div class="go">▶ BAŞLA</div>
+</section>
+
+<!-- L1 LİSANS NEDİR -->
+<section class="slide" data-sec="e" data-notes="Lisans, bir yazılımı ya da eseri nasıl kullanabileceğimizi belirleyen izin belgesidir. Kurulumda çıkan kullanıcı sözleşmesini çoğu kişi okumadan kabul eder. Kurulum penceresindeki işaretli satırlara dokun: uygulamanın hangi verilere erişeceği (konum, rehber, kamera) bu sözleşmede yazar. Soru: 'Bir el feneri uygulaması neden rehberine erişmek istesin?'">
+  <div class="kick">Seviye 5 · Lisanslar</div>
+  <h2>Lisans ve Kullanıcı Sözleşmesi</h2>
+  <div class="grid2 fill" style="grid-template-columns:1fr 1fr">
+    <div class="card"><h3>Lisans nedir?</h3>
+      <p><b>Lisans</b>, bir yazılımı ya da eseri (görsel, müzik, yazı) nasıl kullanabileceğimizi belirleyen izindir. Bu izni eseri üreten kişi ya da şirket verir.</p>
+      <p>Lisans şu soruların cevabını verir:</p>
+      <div class="egs big"><span>Para ödemem gerekiyor mu?</span><span>Başkalarıyla paylaşabilir miyim?</span><span>Değiştirebilir miyim?</span></div></div>
+    <div class="inst">
+      <div class="ih">Kurulum · SüperFener 2.0</div>
+      <div class="ib">
+        <b>Kullanıcı Sözleşmesi</b>
+        <p>Bu uygulamayı kurarak aşağıdaki koşulları kabul etmiş olursunuz.</p>
+        <p class="tap ihl" data-show="ix1">Uygulama <u>konumunuza</u> her zaman erişebilir.</p>
+        <p class="tap ihl" data-show="ix2">Uygulama <u>rehberinizdeki kişileri</u> okuyabilir.</p>
+        <p class="tap ihl" data-show="ix3">Bilgileriniz <u>reklam firmalarıyla</u> paylaşılabilir.</p>
+        <label class="ik"><span class="bx2"></span> Okudum, kabul ediyorum</label>
+      </div>
+      <div class="ixs"><span id="ix1">Bir fenerin konumuna neden ihtiyacı olsun?</span><span id="ix2">Arkadaşlarının numaraları da paylaşılmış olur.</span><span id="ix3">Verilerin para karşılığı satılabilir. <b>Okumadan kabul etme!</b></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- L2 LİSANS TÜRLERİ -->
+<section class="slide" data-sec="e" data-notes="Dört yazılım lisansı ve bir eser lisansı. Örnekleri sınıftan da iste: kullandıkları programların hangi türde olduğunu tahmin etsinler. Açık kaynakta kaynak kodu, programın tarifi gibidir; herkes görebilir ve geliştirebilir. Creative Commons yazılım için değil; görsel, müzik ve yazı gibi eserler içindir.">
+  <div class="kick">Seviye 5 · Lisanslar</div>
+  <h2>Lisans Türleri</h2>
+  <div class="lic">
+    <div class="card" style="--sc:var(--red)"><span class="tag">ÜCRETLİ</span><h3>Ticari lisans</h3><p class="small">Satın alınarak kullanılır. Kopyalanıp başkasına verilemez.</p><span class="ex">Ör. ücretli ofis ve tasarım programları</span></div>
+    <div class="card" style="--sc:var(--blue)"><span class="tag">ÜCRETSİZ</span><h3>Ücretsiz yazılım</h3><p class="small">Para ödemeden kullanılır ama içi kapalıdır, değiştirilemez.</p><span class="ex">Ör. birçok internet tarayıcısı</span></div>
+    <div class="card" style="--sc:var(--mustard)"><span class="tag">SÜRELİ</span><h3>Deneme sürümü</h3><p class="small">Belli bir süre ya da kısıtlı özellikle ücretsizdir, sonra satın alınır.</p><span class="ex">Ör. "30 gün ücretsiz dene"</span></div>
+    <div class="card" style="--sc:var(--green)"><span class="tag">AÇIK</span><h3>Açık kaynak</h3><p class="small">Ücretsizdir. Kaynak kodu herkese açıktır; incelenebilir, değiştirilebilir, paylaşılabilir.</p><span class="ex">Ör. Firefox, LibreOffice, VLC</span></div>
+    <div class="card" style="--sc:var(--violet)"><span class="tag">ESER</span><h3>Creative Commons</h3><p class="small">Görsel, müzik ve yazılar için. Eser sahibi hangi izinleri verdiğini simgelerle belirtir.</p><span class="ex">Ör. CC BY: adını vererek kullan</span></div>
+  </div>
+</section>
+
+<!-- L3 KARŞILAŞTIRMA -->
+<section class="slide" data-sec="e" data-notes="BTY.6.4.4 b ve c: benzerlik ve farklılık. Her hücreye dokunmadan önce sınıfa sor. Tablo dolunca alttaki iki soruyu sor. Benzerlik: hepsi yasal kullanım izni verir ve kurallarına uymak gerekir; ücretsiz yazılım ile açık kaynak para istemez. Farklılık: para, kaynak kodunun açık olup olmaması, değiştirme ve paylaşma izni.">
+  <div class="kick">Etkinlik · Karşılaştır</div>
+  <h2>Lisansları Karşılaştıralım</h2>
+  <table class="lt">
+    <tr><th></th><th>Ticari</th><th>Ücretsiz</th><th>Deneme</th><th>Açık kaynak</th></tr>
+    <tr><td><b>Para ödenir mi?</b></td><td><span class="yn tap y">Evet</span></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap m">Süre bitince</span></td><td><span class="yn tap n">Hayır</span></td></tr>
+    <tr><td><b>Kaynak kodu açık mı?</b></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap y">Evet</span></td></tr>
+    <tr><td><b>Değiştirilebilir mi?</b></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap y">Evet</span></td></tr>
+    <tr><td><b>Başkasıyla paylaşılabilir mi?</b></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap m">Çoğu zaman</span></td><td><span class="yn tap m">Deneme sürümü</span></td><td><span class="yn tap y">Evet</span></td></tr>
+  </table>
+  <div class="grid2" style="gap:18px">
+    <button class="blank block" style="--sc:var(--green)"><span class="ph">Benzerlikleri neler?</span><span class="a">Hepsi programı <b>yasal</b> olarak kullanma izni verir ve hepsinin <b>kurallarına uymak</b> gerekir. Ücretsiz yazılım ile açık kaynak para istemez.</span></button>
+    <button class="blank block" style="--sc:var(--red)"><span class="ph">Farkları neler?</span><span class="a"><b>Para</b> istenip istenmemesi, <b>kaynak kodunun</b> açık olup olmaması, <b>değiştirme</b> ve <b>paylaşma</b> izni.</span></button>
+  </div>
+</section>
+
+<!-- L4 SINIFLA -->
+<section class="slide" data-sec="e" data-notes="Bir duruma dokun, sonra lisans türüne dokun. Yanlışsa kart sallanır.">
+  <div class="kick">Etkinlik · Eşleştir</div>
+  <h2>Bu Hangi Lisans?</h2>
+  <div class="sort">
+    <div class="tray"><button class="chip" data-k="t">Mağazadan satın alınan tasarım programı</button><button class="chip" data-k="d">30 gün sonra "Satın al" diyen video programı</button><button class="chip" data-k="a">Kodunu herkesin görüp geliştirebildiği program</button><button class="chip" data-k="u">Para istemeyen ama kodu kapalı tarayıcı</button><button class="chip" data-k="c">"Adımı yazarak kullanabilirsin" diyen fotoğraf</button><button class="chip" data-k="d">Bazı özellikleri kilitli, "Tam sürüme geç" diyen oyun</button><button class="chip" data-k="a">Gönüllülerin birlikte yazdığı ofis programı</button><button class="chip" data-k="t">Kutusunda tek bilgisayar lisansı yazan program</button></div>
+    <div class="bins" style="grid-template-columns:repeat(5,1fr)">
+      <div class="bin" data-k="t" style="--bc:var(--red)"><b>Ticari</b><div class="got"></div></div>
+      <div class="bin" data-k="u" style="--bc:var(--blue)"><b>Ücretsiz</b><div class="got"></div></div>
+      <div class="bin" data-k="d" style="--bc:var(--mustard)"><b>Deneme</b><div class="got"></div></div>
+      <div class="bin" data-k="a" style="--bc:var(--green)"><b>Açık kaynak</b><div class="got"></div></div>
+      <div class="bin" data-k="c" style="--bc:var(--violet)"><b>Creative Commons</b><div class="got"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- L5 CC -->
+<section class="slide" data-sec="e" data-notes="Creative Commons simgeleri. Simgelere dokunarak bir lisans oluştur; sağda ne anlama geldiği ve okul afişinde kullanılıp kullanılamayacağı yazar. Kurallar: BY her CC lisansında vardır (adını ver). NC: ticari kullanma (satış, reklam yok). ND: değiştirme. SA: değiştirirsen aynı lisansla paylaş. ND ve SA birlikte seçilemez. Okul afişi ticari değildir; ama afiş için fotoğraf kırpılırsa ND'ye uyulmamış olur.">
+  <div class="kick">Etkinlik · Lisans oluştur</div>
+  <h2>Creative Commons Simgeleri</h2>
+  <div class="ccw">
+    <div class="ccbtns">
+      <button class="ccb on lock" data-cc="BY"><b>BY</b><span>Adını ver</span><small>Her CC lisansında var</small></button>
+      <button class="ccb" data-cc="NC"><b>NC</b><span>Ticari kullanma</span><small>Satış ve reklam yok</small></button>
+      <button class="ccb" data-cc="ND"><b>ND</b><span>Değiştirme</span><small>Olduğu gibi kullan</small></button>
+      <button class="ccb" data-cc="SA"><b>SA</b><span>Aynı lisansla paylaş</span><small>Değiştirirsen aynı izinle paylaş</small></button>
+    </div>
+    <div class="ccout">
+      <span class="ccname" id="ccname">CC BY</span>
+      <p id="ccdesc"></p>
+      <div class="ccq"><b>Okul afişinde bu fotoğrafı kırparak kullanabilir miyim?</b><span id="ccans"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- L6 KORSAN -->
+<section class="slide" data-sec="e" data-notes="Lisanssız (korsan) yazılım. Kartları sırayla aç. Bağlantıyı Seviye 1'e kur: bedava 'kırık' programlar Truva atlarının en sık saklandığı yerdir. Yasal sorumluluk: lisanssız yazılım kullanmak ve dağıtmak telif hakkı ihlalidir (12. haftadaki telif hakkı konusu).">
+  <div class="kick">Seviye 5 · Lisanslar</div>
+  <h2>Korsan Yazılımın Bedeli</h2>
+  <div class="grid2 fill" style="grid-template-columns:520px 1fr">
+    <div class="brw" style="align-self:start"><div class="bt"><i></i><i></i><i></i></div><div class="url"><span class="nl">⚠ Güvenli değil</span>http://bedava-program-indir.biz</div>
+      <div class="pirate"><b>FOTO DÜZENLEYİCİ PRO</b><span>%100 ücretsiz · lisans kırıklı · tek tıkla</span><span class="dlb">İNDİR</span></div></div>
+    <div class="rows" style="gap:14px">
+      <div class="row" style="grid-template-columns:1fr"><button class="blank"><span class="ph">1. bedel: Yasal</span><span class="a"><b>Yasal:</b> lisanssız program kullanmak ve dağıtmak telif hakkı ihlalidir.</span></button></div>
+      <div class="row" style="grid-template-columns:1fr"><button class="blank"><span class="ph">2. bedel: Güvenlik</span><span class="a"><b>Güvenlik:</b> içinden Truva atı ya da casus yazılım çıkabilir.</span></button></div>
+      <div class="row" style="grid-template-columns:1fr"><button class="blank"><span class="ph">3. bedel: Güncelleme</span><span class="a"><b>Güncelleme:</b> güvenlik açıkları kapatılamaz, program bozulabilir.</span></button></div>
+      <div class="row" style="grid-template-columns:1fr"><button class="blank"><span class="ph">4. bedel: Emek</span><span class="a"><b>Emek:</b> programı yapanların hakkı yenmiş olur. Bunun yerine ücretsiz ya da açık kaynak bir benzeri kullanılabilir.</span></button></div>
+    </div>
+  </div>
+</section>
+
 <!-- 21 SÖZLEŞME -->
-<section class="slide" data-sec="d" data-notes="Siber Kalkan Sözleşmesi (MEB'in sınıf sözleşmesi önerisinden). Her maddeyi bir öğrenci okusun ve dokunarak imzalasın. İstersen maddeleri kâğıda yazıp sınıfa asın, herkes imzalasın.">
+<section class="slide" data-sec="lab" data-notes="Siber Kalkan Sözleşmesi (MEB'in sınıf sözleşmesi önerisinden). Her maddeyi bir öğrenci okusun ve dokunarak imzalasın. İstersen maddeleri kâğıda yazıp sınıfa asın, herkes imzalasın.">
   <div class="kick">Sınıf sözleşmesi</div>
   <h2>Siber Kalkan Sözleşmemiz</h2>
   <div class="pledge">
     <button class="pl2" data-n="1">Şifremi kimseyle paylaşmam.<span class="sg">İMZA</span></button>
     <button class="pl2" data-n="2">Uzun, karışık ve her hesapta farklı şifre kullanırım.<span class="sg">İMZA</span></button>
     <button class="pl2" data-n="3">Bir bağlantıya tıklamadan önce adresine bakarım.<span class="sg">İMZA</span></button>
-    <button class="pl2" data-n="4">Tanımadığım ekleri ve korsan programları açmam.<span class="sg">İMZA</span></button>
+    <button class="pl2" data-n="4">Tanımadığım ekleri açmam, korsan program kullanmam.<span class="sg">İMZA</span></button>
     <button class="pl2" data-n="5">Şifresiz Wi-Fi'da şifre ve kişisel bilgi girmem.<span class="sg">İMZA</span></button>
     <button class="pl2" data-n="6">Bir sorun olursa güvendiğim bir büyüğe söylerim.<span class="sg">İMZA</span></button>
   </div>
@@ -1281,7 +1442,7 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
   <span class="big2">VS</span>
   <div class="lv">FİNAL</div>
   <h2>Takım Düellosu</h2>
-  <div class="kz">Mavi takım ile Turuncu takım karşı karşıya. 10 soru, her doğru cevap 1 puan.</div>
+  <div class="kz">Mavi takım ile Turuncu takım karşı karşıya. 12 soru, her doğru cevap 1 puan.</div>
   <div class="go">▶ BAŞLA</div>
 </section>
 
@@ -1312,7 +1473,7 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
 <nav class="bar" aria-label="Sunum kontrolü">
   <button class="nb" id="prev" aria-label="Önceki slayt">←<span class="hidesm"> Geri</span></button>
   <div class="secs" id="secs">
-    <button data-go="giris">Giriş</button><button data-go="a">1 · Riskler</button><button data-go="b">2 · Önlemler</button><button data-go="c">3 · Bilgi güvenliği</button><button data-go="d">4 · Değerlendir</button><button data-go="lab">Düello</button>
+    <button data-go="giris">Giriş</button><button data-go="a">1 · Riskler</button><button data-go="b">2 · Önlemler</button><button data-go="c">3 · Bilgi güvenliği</button><button data-go="d">4 · Değerlendir</button><button data-go="e">5 · Lisanslar</button><button data-go="lab">Final</button>
   </div>
   <div class="prog"><i id="progBar"></i></div>
   <span class="cnt" id="cnt">1 / 1</span>
@@ -1636,7 +1797,9 @@ const DQ=[
  ["Bilgiyi yalnızca izni olan kişilerin görebilmesi hangi bileşendir?",["Gizlilik","Bütünlük","Erişilebilirlik"],0,""],
  ["Sınav notunun izinsiz değiştirilmesi hangi bileşeni bozar?",["Gizlilik","Bütünlük","Erişilebilirlik"],1,""],
  ["Site çöktüğü için EBA'ya girememek hangi bileşenin bozulmasıdır?",["Bütünlük","Gizlilik","Erişilebilirlik"],2,""],
- ["Kafede şifresiz Wi-Fi'a bağlısın. Hangisini yapmamalısın?",["Hava durumuna bakmak","Şifreni ve kart bilgini girmek","Haber okumak"],1,"Gerekirse mobil veri kullan."]];
+ ["Kafede şifresiz Wi-Fi'a bağlısın. Hangisini yapmamalısın?",["Hava durumuna bakmak","Şifreni ve kart bilgini girmek","Haber okumak"],1,"Gerekirse mobil veri kullan."],
+ ["Kaynak kodu herkese açık olan, değiştirilip paylaşılabilen yazılım lisansı hangisi?",["Deneme sürümü","Açık kaynak","Ticari lisans"],1,""],
+ ["Belli bir süre ücretsiz olup sonra satın alınması istenen yazılım hangisi?",["Deneme sürümü","Açık kaynak","Ücretsiz yazılım"],0,""]];
 let dqi=0;const dqDone={};
 function dqShow(){const q=DQ[dqi];$("#dqn").textContent=`SORU ${dqi+1} / ${DQ.length}`;$("#dqturn").textContent=`Sıra: ${dqi%2?"Turuncu":"Mavi"} takım`;$("#dqt").textContent=q[0];$("#dqx").textContent="";
   const o=$("#dqo");o.innerHTML="";q[1].forEach((t,i)=>{const b=document.createElement("button");b.className="opt";b.innerHTML=`<i>${"ABC"[i]}</i><span>${t}</span>`;
@@ -1660,5 +1823,20 @@ $("#resetAns").addEventListener("click",()=>{
   if($("#dqt")){dqi=0;for(const k in dqDone)delete dqDone[k];dqShow()}
 });
 })();
+/* ---------- CC oluşturucu ---------- */
+(function(){const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+if(!$("#ccname"))return;
+function paint(){const on=new Set($$(".ccb.on").map(b=>b.dataset.cc));
+  $$(".ccb").forEach(b=>{const c=b.dataset.cc;b.classList.toggle("off",(c==="ND"&&on.has("SA"))||(c==="SA"&&on.has("ND")))});
+  const parts=["BY"];["NC","ND","SA"].forEach(c=>{if(on.has(c))parts.push(c)});
+  $("#ccname").textContent="CC "+parts.join("-");
+  let d="Eser sahibinin <b>adını vererek</b> kullanabilirsin";
+  d+=on.has("NC")?", ama <b>para kazanmak için</b> kullanamazsın":", ticari amaçla da kullanabilirsin";
+  d+=on.has("ND")?". Eseri <b>değiştiremezsin</b>, olduğu gibi kullanırsın.":on.has("SA")?". Değiştirebilirsin, ama yeni eseri <b>aynı lisansla</b> paylaşmalısın.":". Değiştirebilirsin.";
+  $("#ccdesc").innerHTML=d;
+  const a=$("#ccans");if(on.has("ND")){a.className="no";a.textContent="Hayır. Kırpmak değiştirmektir; ND buna izin vermez. Olduğu gibi kullanabilir, adını yazabilirsin."}else{a.className="ok";a.textContent="Evet, fotoğrafçının adını afişe yazarak."+(on.has("SA")?" Afişi de aynı lisansla paylaşmalısın.":"")}}
+$$(".ccb").forEach(b=>b.addEventListener("click",e=>{e.stopPropagation();if(b.classList.contains("lock")||b.classList.contains("off"))return;b.classList.toggle("on");paint()}));
+$("#resetAns").addEventListener("click",()=>{$$(".ccb:not(.lock)").forEach(b=>b.classList.remove("on"));paint()});
+paint()})();
 </script>
 </body></html>
