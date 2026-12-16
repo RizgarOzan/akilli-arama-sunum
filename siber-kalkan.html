@@ -1027,6 +1027,17 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
 .exitg .card code{font-family:var(--f-mono);font-size:.9em;background:var(--sc-soft,#eef);padding:0 6px;border-radius:4px}
 .exitg .qn{position:absolute;left:20px;top:20px;width:40px;height:40px;border-radius:50%;background:#0b1030;color:var(--lime);display:grid;place-items:center;font:700 22px var(--f-mono)}
 .exitg .blank{margin-top:auto}
+
+/* okunabilirlik: içerik metni en az 21-23px */
+.risks p{font-size:23px}.risks .ex{font-size:21px}
+.tog small{font-size:20px}
+.cia .bz{font-size:22px}
+.folder .qs span{font-size:23px}
+.inst .ib{font-size:23px}.ixs span{font-size:22px}
+.ccb small{font-size:21px}
+.exitg .blank{min-height:78px}
+
+.ccq{cursor:pointer}.ccq .cch{font-style:normal;color:#b7f22e;font-weight:700}.ccq:not(.open) #ccans{display:none}.ccq.open .cch{display:none}
 </style>
 
 <div class="deck">
@@ -1357,8 +1368,8 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
   <div class="kick">Seviye 5 · Lisanslar</div>
   <h2>Lisans Türleri</h2>
   <div class="lic">
-    <div class="card" style="--sc:var(--red)"><span class="tag">ÜCRETLİ</span><h3>Ticari lisans</h3><p class="small">Satın alınarak kullanılır. Kopyalanıp başkasına verilemez.</p><span class="ex">Ör. ücretli ofis ve tasarım programları</span></div>
-    <div class="card" style="--sc:var(--blue)"><span class="tag">ÜCRETSİZ</span><h3>Ücretsiz yazılım</h3><p class="small">Para ödemeden kullanılır ama kaynak kodu kapalıdır, değiştirilemez.</p><span class="ex">Ör. birçok internet tarayıcısı</span></div>
+    <div class="card" style="--sc:var(--red)"><span class="tag">ÜCRETLİ</span><h3>Ticari lisans</h3><p class="small">Satın alınarak kullanılır. Kopyalanıp başkasına verilemez.</p><span class="ex">Ör. Microsoft Office, Photoshop</span></div>
+    <div class="card" style="--sc:var(--blue)"><span class="tag">ÜCRETSİZ</span><h3>Ücretsiz yazılım</h3><p class="small">Para ödemeden kullanılır ama kaynak kodu kapalıdır, değiştirilemez.</p><span class="ex">Ör. WhatsApp, Google Chrome</span></div>
     <div class="card" style="--sc:var(--mustard)"><span class="tag">SÜRELİ</span><h3>Deneme sürümü</h3><p class="small">Belli bir süre ya da kısıtlı özellikle ücretsizdir, sonra satın alınır.</p><span class="ex">Ör. "30 gün ücretsiz dene"</span></div>
     <div class="card" style="--sc:var(--green)"><span class="tag">AÇIK</span><h3>Açık kaynak</h3><p class="small">Genellikle ücretsizdir. Kaynak kodu herkese açıktır; incelenebilir, değiştirilebilir, paylaşılabilir.</p><span class="ex">Ör. Firefox, LibreOffice, VLC</span></div>
     <div class="card" style="--sc:var(--violet)"><span class="tag">ESER</span><h3>Creative Commons</h3><p class="small">Görsel, müzik ve yazılar için. Eser sahibi hangi izinleri verdiğini simgelerle belirtir.</p><span class="ex">Ör. CC BY: adını vererek kullan</span></div>
@@ -1387,7 +1398,7 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
   <div class="kick">Etkinlik · Eşleştir</div>
   <h2>Bu Hangi Lisans?</h2>
   <div class="sort">
-    <div class="tray"><button class="chip" data-k="t">Mağazadan satın alınan tasarım programı</button><button class="chip" data-k="d">30 gün sonra "Satın al" diyen video programı</button><button class="chip" data-k="a">Kodunu herkesin görüp geliştirebildiği program</button><button class="chip" data-k="u">Para istemeyen ama kodu kapalı tarayıcı</button><button class="chip" data-k="c">"Adımı yazarak kullanabilirsin" diyen fotoğraf</button><button class="chip" data-k="d">Bazı özellikleri kilitli, "Tam sürüme geç" diyen oyun</button><button class="chip" data-k="a">Gönüllülerin birlikte yazdığı ofis programı</button><button class="chip" data-k="t">Kutusunda tek bilgisayar lisansı yazan program</button></div>
+    <div class="tray"><button class="chip" data-k="t">Mağazadan satın alınan tasarım programı</button><button class="chip" data-k="d">30 gün sonra "Satın al" diyen video programı</button><button class="chip" data-k="a">Kodunu herkesin görüp geliştirebildiği program</button><button class="chip" data-k="u">Para istemeyen ama kodu kapalı mesajlaşma uygulaması</button><button class="chip" data-k="c">"Adımı yazarak kullanabilirsin" diyen fotoğraf</button><button class="chip" data-k="d">Bazı özellikleri kilitli, "Tam sürüme geç" diyen oyun</button><button class="chip" data-k="a">Gönüllülerin birlikte yazdığı ofis programı</button><button class="chip" data-k="t">Kutusunda tek bilgisayar lisansı yazan program</button></div>
     <div class="bins" style="grid-template-columns:repeat(5,1fr)">
       <div class="bin" data-k="t" style="--bc:var(--red)"><b>Ticari</b><div class="got"></div></div>
       <div class="bin" data-k="u" style="--bc:var(--blue)"><b>Ücretsiz</b><div class="got"></div></div>
@@ -1412,7 +1423,7 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
     <div class="ccout">
       <span class="ccname" id="ccname">CC BY</span>
       <p id="ccdesc"></p>
-      <div class="ccq"><b>Okul afişinde bu fotoğrafı kırparak kullanabilir miyim?</b><span id="ccans"></span></div>
+      <div class="ccq" id="ccq"><b>Okul afişinde bu fotoğrafı kırparak kullanabilir miyim?</b><i class="cch">? Cevap için dokun</i><span id="ccans"></span></div>
     </div>
   </div>
 </section>
@@ -1858,8 +1869,9 @@ function paint(){const on=new Set($$(".ccb.on").map(b=>b.dataset.cc));
   d+=on.has("ND")?". Eseri <b>değiştiremezsin</b>, olduğu gibi kullanırsın.":on.has("SA")?". Değiştirebilirsin, ama yeni eseri <b>aynı lisansla</b> paylaşmalısın.":". Değiştirebilirsin.";
   $("#ccdesc").innerHTML=d;
   const a=$("#ccans");if(on.has("ND")){a.className="no";a.textContent="Hayır. Kırpmak değiştirmektir; ND buna izin vermez. Olduğu gibi kullanabilir, adını yazabilirsin."}else{a.className="ok";a.textContent="Evet, fotoğrafçının adını afişe yazarak."+(on.has("SA")?" Afişi de aynı lisansla paylaşmalısın.":"")}}
-$$(".ccb").forEach(b=>b.addEventListener("click",e=>{e.stopPropagation();if(b.classList.contains("lock")||b.classList.contains("off"))return;b.classList.toggle("on");paint()}));
-$("#resetAns").addEventListener("click",()=>{$$(".ccb:not(.lock)").forEach(b=>b.classList.remove("on"));paint()});
+$$(".ccb").forEach(b=>b.addEventListener("click",e=>{e.stopPropagation();if(b.classList.contains("lock")||b.classList.contains("off"))return;b.classList.toggle("on");$("#ccq").classList.remove("open");paint()}));
+$("#resetAns").addEventListener("click",()=>{$$(".ccb:not(.lock)").forEach(b=>b.classList.remove("on"));$("#ccq").classList.remove("open");paint()});
+$("#ccq").addEventListener("click",e=>{e.stopPropagation();$("#ccq").classList.toggle("open")});
 paint()})();
 </script>
 </body></html>
