@@ -1019,6 +1019,14 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
 .pirate .dlb{background:#fff;color:#c81d6a;font-weight:700;border-radius:8px;padding:10px 24px;font-size:24px;animation:blink 1s steps(1) infinite}
 
 .cover .meta{max-width:900px;line-height:1.5}
+
+.card .do{margin-top:10px;color:var(--ink)}.card .do b{color:var(--sc,var(--ink))}
+.exitg{display:grid;grid-template-columns:1fr 1fr;gap:20px;flex:1;min-height:0}
+.exitg .card{display:flex;flex-direction:column;gap:12px;padding:20px 24px 20px 74px;position:relative}
+.exitg .card p{font-size:25px;line-height:1.4;margin:0}
+.exitg .card code{font-family:var(--f-mono);font-size:.9em;background:var(--sc-soft,#eef);padding:0 6px;border-radius:4px}
+.exitg .qn{position:absolute;left:20px;top:20px;width:40px;height:40px;border-radius:50%;background:#0b1030;color:var(--lime);display:grid;place-items:center;font:700 22px var(--f-mono)}
+.exitg .blank{margin-top:auto}
 </style>
 
 <div class="deck">
@@ -1026,7 +1034,7 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
 <div class="stage" id="stage">
 
 <!-- 1 KAPAK -->
-<section class="slide cover" data-sec="giris" data-notes="Kazanım: BTY.6.4.3 Siber ortamda güvenlik önlemlerini yönetebilme (a risk, b önlem, c bilgi güvenliğinin bileşenleri, ç değerlendirme). Kazanım 2: BTY.6.4.4 Kullanım haklarına göre lisans türlerini karşılaştırabilme (Seviye 5). Önerilen akış: 1. ders Seviye 1-3 (riskler, önlemler, bileşenler), 2. ders Seviye 4-5 (vaka, hikâye, lisanslar) ve takım düellosu. Alttaki Mavi/Turuncu puanlar bütün ders boyunca takım yarışması için. Boşluk tuşu ya da kumanda sıradaki cevabı açar, açılacak bir şey yoksa ileri geçer.">
+<section class="slide cover" data-sec="giris" data-notes="Kazanım: BTY.6.4.3 Siber ortamda güvenlik önlemlerini yönetebilme (a risk, b önlem, c bilgi güvenliğinin bileşenleri, ç değerlendirme). Kazanım 2: BTY.6.4.4 Kullanım haklarına göre lisans türlerini karşılaştırabilme (Seviye 5). Zaman planı (2 × 40 dk). 1. ders: Giriş 4 dk, Seviye 1 (riskler) 10 dk, Seviye 2 (önlemler, şifre lab, eşleştirme, profil) 19 dk, Seviye 3 (bileşenler, çark) 7 dk. 2. ders: Seviye 4 (hikâye, vaka) 12 dk, Seviye 5 (lisanslar) 16 dk, sözleşme 2 dk, düello 6 dk, çıkış kartı 4 dk. Doğru/Yanlış hızlı turu esnektir: 1. derste zaman kalırsa ya da 2. dersin başında 5 dakikalık tekrar olarak oynatılır. Süre daralırsa düelloda 8 soruda durulabilir, Creative Commons slaytı kısa geçilebilir. Alttaki Mavi/Turuncu puanlar bütün ders boyunca takım yarışması için. Boşluk tuşu ya da kumanda sıradaki cevabı açar, açılacak bir şey yoksa ileri geçer.">
   <div class="meta">6. sınıf · Bilişim Teknolojileri ve Yazılım<br>BTY.6.4.3 · BTY.6.4.4</div>
   <h1>Siber<br><em>Kalkan</em></h1>
   <p class="sub">Siber ortamdaki riskleri tanı, önlemini al, bilgini koru.</p>
@@ -1069,9 +1077,9 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
   <div class="risks">
     <div class="card"><span class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 4v6a8 8 0 0 0 8 8M4 4l4 3M12 18l-2 3"/><circle cx="16" cy="9" r="4"/></svg></span><h3>Oltalama</h3><p>Sahte bir mesaj ya da siteyle şifre ve bilgilerin çalınması. Kimlik avı da denir.</p><span class="ex">"Hediye kazandın, giriş yap!"</span></div>
     <div class="card"><span class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0"/></svg></span><h3>Hesap ele geçirme</h3><p>Zayıf ya da paylaşılmış bir şifre yüzünden hesaba başkasının girmesi.</p><span class="ex">Şifre: "123456"</span></div>
-    <div class="card"><span class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="13" r="6"/><path d="M12 7V3M6 13H2M22 13h-4M7.5 8.5 5 6M16.5 8.5 19 6M7.5 17.5 5 20M16.5 17.5 19 20"/></svg></span><h3>Zararlı yazılım</h3><p>Bilgisayara ya da telefona zarar veren, bilgi çalan programlardır.</p><span class="ex">Korsan oyun, bilinmeyen ek</span></div>
+    <div class="card"><span class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="13" r="6"/><path d="M12 7V3M6 13H2M22 13h-4M7.5 8.5 5 6M16.5 8.5 19 6M7.5 17.5 5 20M16.5 17.5 19 20"/></svg></span><h3>Zararlı yazılım</h3><p>Bilgisayara ya da telefona zarar veren, bilgi çalan programlar.</p><span class="ex">Korsan oyun, bilinmeyen ek</span></div>
     <div class="card"><span class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><h3>Kişisel bilgi paylaşımı</h3><p>Adres, okul, konum ya da telefon numarasının herkese açık paylaşılması.</p><span class="ex">Profilde "Atatürk Ortaokulu 6-A"</span></div>
-    <div class="card"><span class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></svg></span><h3>Şifresiz Wi-Fi</h3><p>Şifresiz ağlarda gönderilen bilgiler başkaları tarafından izlenebilir.</p><span class="ex">"Kafe_Bedava_WiFi"</span></div>
+    <div class="card"><span class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></svg></span><h3>Şifresiz Wi-Fi</h3><p>Şifresiz ağlarda bilgiler izlenebilir. Dolandırıcılar sahte ağ da kurabilir.</p><span class="ex">"Kafe_Bedava_WiFi"</span></div>
   </div>
 </section>
 
@@ -1112,6 +1120,7 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
       <div class="clue" id="o3"><i>3</i><span><b>Acele ettiriyor.</b> Düşünmeden tıklaman isteniyor.</span></div>
       <div class="clue" id="o4"><i>4</i><span><b>Para istiyor.</b> Küçük bir ödeme bahanesiyle kart bilgileri çalınmak isteniyor.</span></div>
       <div class="clue" id="o5"><i>5</i><span><b>Bağlantı</b> garip bir adrese gidiyor (.xyz).</span></div>
+      <button class="blank block" style="margin-top:auto"><span class="ph">Böyle bir mesaj gelirse ne yaparsın?</span><span class="a">Bağlantıya <b>tıklamam</b>, bir büyüğüme <b>gösteririm</b>, mesajı silerim. Kargomu firmanın kendi uygulamasından kontrol ederim.</span></button>
     </div>
   </div>
 </section>
@@ -1179,7 +1188,7 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
       <p class="small muted">Kilit tek başına yetmez. Adresin doğru olduğunu da kontrol et.</p></div>
     <div class="card"><h3>Halka açık Wi-Fi</h3>
       <div class="wifi"><div class="open"><span>Kafe_Bedava_WiFi</span><small>şifresiz · açık ağ</small></div><div><span>Ev_Internet</span><small>🔒 şifreli</small></div></div>
-      <p>Şifresiz ağlarda gönderdiğin bilgiler başkaları tarafından izlenebilir.</p>
+      <p>Şifresiz ağlarda gönderdiğin bilgiler izlenebilir. Dolandırıcılar "bedava" adıyla <b>sahte ağ</b> da kurabilir.</p>
       <div class="egs big"><span><b>Yapma:</b> şifre, kart bilgisi, kişisel bilgi girme.</span><span><b>Yap:</b> gerekirse mobil veri kullan.</span></div></div>
   </div>
 </section>
@@ -1189,10 +1198,10 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
   <div class="kick">Seviye 2 · Önlemler</div>
   <h2>Güvenlik Yazılımları</h2>
   <div class="grid4 fill">
-    <div class="card"><h3>Antivirüs</h3><p class="small">Zararlı yazılımları tarar, bulur ve temizler.</p><span class="ex">Bilgisayarın <b>doktoru</b> gibi</span></div>
-    <div class="card"><h3>Güvenlik duvarı</h3><p class="small">Bilgisayara girip çıkan bağlantıları denetler, şüpheli olanları engeller.</p><span class="ex">Kapıdaki <b>güvenlik görevlisi</b> gibi</span></div>
-    <div class="card"><h3>Şifreleme</h3><p class="small">Bilgiyi yalnızca anahtarı olanın okuyabileceği bir biçime çevirir.</p><span class="ex"><b>Gizli dil</b> gibi: <code style="font-family:var(--f-mono)">Merhaba → Xq7#pL2</code></span></div>
-    <div class="card"><h3>Güncelleme</h3><p class="small">Programlardaki güvenlik açıklarını kapatır. Ertelenmemelidir.</p><span class="ex">Kapıdaki <b>çatlağı onarmak</b> gibi</span></div>
+    <div class="card"><h3>Antivirüs</h3><p class="small">Zararlı yazılımları tarar, bulur ve temizler.</p><p class="small do"><b>Sen:</b> Açık ve güncel tut, indirdiğin dosyayı tarat.</p><span class="ex">Bilgisayarın <b>doktoru</b> gibi</span></div>
+    <div class="card"><h3>Güvenlik duvarı</h3><p class="small">Bilgisayara girip çıkan bağlantıları denetler, şüpheli olanları engeller.</p><p class="small do"><b>Sen:</b> Kapatma; bir program izin isterse bir büyüğüne sor.</p><span class="ex">Kapıdaki <b>güvenlik görevlisi</b> gibi</span></div>
+    <div class="card"><h3>Şifreleme</h3><p class="small">Bilgiyi yalnızca anahtarı olanın okuyabileceği bir biçime çevirir.</p><p class="small do"><b>Sen:</b> Şifre girmeden önce adreste kilidi ara.</p><span class="ex"><b>Gizli dil</b> gibi: <code style="font-family:var(--f-mono)">Merhaba → Xq7#pL2</code></span></div>
+    <div class="card"><h3>Güncelleme</h3><p class="small">Programlardaki güvenlik açıklarını kapatır.</p><p class="small do"><b>Sen:</b> Güncelleme gelince ertelemeden yükle.</p><span class="ex">Kapıdaki <b>çatlağı onarmak</b> gibi</span></div>
   </div>
 </section>
 
@@ -1231,7 +1240,7 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
 </section>
 
 <!-- 14 HIZLI TUR -->
-<section class="slide" data-sec="b" data-notes="Hızlı tur. Sınıfı iki takıma ayır (Mavi, Turuncu). Her ifadede sırayla bir takım cevap verir; doğruysa alttaki çubuktan o takıma +1 ver. Her ifade için 15 saniye var. Açıklamayı mutlaka oku: kilit simgesi bağlantının şifreli olduğunu gösterir ama sitenin güvenilir olduğunu tek başına kanıtlamaz.">
+<section class="slide" data-sec="b" data-notes="Esnek etkinlik (yaklaşık 5 dk): 1. derste zaman kalırsa ya da 2. dersin başında tekrar olarak oynatılır. Hızlı tur. Sınıfı iki takıma ayır (Mavi, Turuncu). Her ifadede sırayla bir takım cevap verir; doğruysa alttaki çubuktan o takıma +1 ver. Her ifade için 15 saniye var. Açıklamayı mutlaka oku: kilit simgesi bağlantının şifreli olduğunu gösterir ama sitenin güvenilir olduğunu tek başına kanıtlamaz.">
   <div class="kick">Etkinlik · Hızlı tur</div>
   <h2>Doğru mu, Yanlış mı?</h2>
   <div class="tf">
@@ -1440,7 +1449,7 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
 </section>
 
 <!-- 22 DÜELLO SEVİYE -->
-<section class="slide level" data-sec="lab" data-notes="Takım düellosu. Sınıfı iki takıma ayır. Bir sonraki slaytta sorular tek tek gelir.">
+<section class="slide level" data-sec="lab" data-notes="Takım düellosu. Sınıfı iki takıma ayır. Bir sonraki slaytta sorular tek tek gelir. Yaklaşık 6 dakika; süre azsa 8. soruda durup sonucu göster.">
   <span class="big2">VS</span>
   <div class="lv">FİNAL</div>
   <h2>Takım Düellosu</h2>
@@ -1456,6 +1465,18 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
     <div class="team t1" id="team1"><b>MAVİ</b><span class="sc" data-team="0">0</span><button data-add="0">+1</button><button class="minus" data-sub="0">−1</button></div>
     <div class="dq"><div class="qn"><span id="dqn">SORU 1 / 10</span><span id="dqturn">Sıra: Mavi takım</span></div><div class="qt" id="dqt"></div><div class="opts" id="dqo"></div><div class="ex2" id="dqx"></div><div class="nav2"><button id="dqp">← Önceki</button><button class="nx" id="dqn2">Sonraki soru →</button></div></div>
     <div class="team t2" id="team2"><b>TURUNCU</b><span class="sc" data-team="1">0</span><button data-add="1">+1</button><button class="minus" data-sub="1">−1</button></div>
+  </div>
+</section>
+
+<!-- ÇIKIŞ KARTI -->
+<section class="slide" data-sec="lab" data-notes="Bireysel değerlendirme, yaklaşık 4 dakika. Her öğrenci dört cevabı kendi kâğıdına yazsın, konuşmadan. Sonra cevapları birer birer aç; öğrenciler kendi kâğıtlarını kontrol etsin. Kâğıtları topla: hangi kazanımda eksik kaldığını gösterir (1. soru risk, 2. önlem, 3. bilgi güvenliği bileşeni, 4. lisans türü).">
+  <div class="kick">Bireysel değerlendirme</div>
+  <h2>Çıkış Kartı</h2>
+  <div class="exitg">
+    <div class="card"><span class="qn">1</span><p>"Tebrikler, telefon kazandın! 10 dakika içinde bilgilerini gir: <code>hediye-telefon.xyz</code>" Bu mesajdaki iki tuzağı yaz.</p><button class="blank block"><span class="ph">Cevap</span><span class="a"><b>Acele ettiriyor</b> (10 dakika), <b>garip adres</b> (.xyz), bilgi istiyor.</span></button></div>
+    <div class="card"><span class="qn">2</span><p>Şifren <code>ali2014</code>. Onu güçlü yapmak için iki değişiklik yaz.</p><button class="blank block"><span class="ph">Cevap</span><span class="a"><b>Uzat</b> (en az 12 karakter), <b>büyük harf, rakam, işaret</b> ekle, <b>ad ve yıl</b> kullanma.</span></button></div>
+    <div class="card"><span class="qn">3</span><p>Biri okulun not sistemine girip notları değiştirdi. Bilgi güvenliğinin hangi bileşeni bozuldu?</p><button class="blank block"><span class="ph">Cevap</span><span class="a"><b>Bütünlük.</b> Bilgi izinsiz değiştirildi.</span></button></div>
+    <div class="card"><span class="qn">4</span><p>Bir programın kodunu görüp değiştirebiliyor, arkadaşınla yasal olarak paylaşabiliyorsun. Lisansı ne olabilir?</p><button class="blank block"><span class="ph">Cevap</span><span class="a"><b>Açık kaynak.</b></span></button></div>
   </div>
 </section>
 
