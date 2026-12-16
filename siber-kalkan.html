@@ -1038,6 +1038,24 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
 .exitg .blank{min-height:78px}
 
 .ccq{cursor:pointer}.ccq .cch{font-style:normal;color:#b7f22e;font-weight:700}.ccq:not(.open) #ccans{display:none}.ccq.open .cch{display:none}
+
+/* Truva sahnesi */
+.troy{cursor:pointer}
+.tscene{align-self:center;max-width:100%;height:auto;overflow:hidden}
+.tscene .hz{transform:translate(10px,69px) scale(-.75,.75)}
+.tscene .hatch{transform-box:fill-box;transform-origin:50% 100%}
+.tscene .sol{opacity:0;transform:translate(291px,140px)}
+.troy.play .hz{animation:tz 2.8s cubic-bezier(.45,.05,.35,1) .3s forwards}
+.troy.play .hatch{animation:th .45s ease-out 3.2s forwards}
+.troy.play .s1{animation:ts1 .9s ease-in-out 3.6s forwards}
+.troy.play .s2{animation:ts2 .9s ease-in-out 4.0s forwards}
+.troy.play .s3{animation:ts3 .9s ease-in-out 4.4s forwards}
+@keyframes tz{0%{transform:translate(10px,69px) scale(-.75,.75)}20%{transform:translate(80px,67px) scale(-.75,.75)}40%{transform:translate(150px,69px) scale(-.75,.75)}60%{transform:translate(230px,67px) scale(-.75,.75)}80%{transform:translate(310px,69px) scale(-.75,.75)}100%{transform:translate(378px,69px) scale(-.75,.75)}}
+@keyframes th{to{transform:translateY(-22px) rotate(-25deg);opacity:0}}
+@keyframes ts1{0%{opacity:0;transform:translate(291px,140px)}30%{opacity:1;transform:translate(280px,108px)}100%{opacity:1;transform:translate(212px,188px)}}
+@keyframes ts2{0%{opacity:0;transform:translate(291px,140px)}30%{opacity:1;transform:translate(286px,104px)}100%{opacity:1;transform:translate(230px,188px)}}
+@keyframes ts3{0%{opacity:0;transform:translate(291px,140px)}30%{opacity:1;transform:translate(292px,100px)}100%{opacity:1;transform:translate(248px,188px)}}
+@media (prefers-reduced-motion:reduce){.troy.play .hz,.troy.play .hatch,.troy.play .sol{animation-duration:.01s;animation-delay:0s}}
 </style>
 
 <div class="deck">
@@ -1045,7 +1063,7 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
 <div class="stage" id="stage">
 
 <!-- 1 KAPAK -->
-<section class="slide cover" data-sec="giris" data-notes="Kazanım: BTY.6.4.3 Siber ortamda güvenlik önlemlerini yönetebilme (a risk, b önlem, c bilgi güvenliğinin bileşenleri, ç değerlendirme). Kazanım 2: BTY.6.4.4 Kullanım haklarına göre lisans türlerini karşılaştırabilme (Seviye 5). Zaman planı (2 × 40 dk). 1. ders: Giriş 4 dk, Seviye 1 (riskler) 10 dk, Seviye 2 (önlemler, şifre lab, eşleştirme, profil) 19 dk, Seviye 3 (bileşenler, çark) 7 dk. 2. ders: Seviye 4 (hikâye, vaka) 12 dk, Seviye 5 (lisanslar) 16 dk, sözleşme 2 dk, düello 6 dk, çıkış kartı 4 dk. Doğru/Yanlış hızlı turu esnektir: 1. derste zaman kalırsa ya da 2. dersin başında 5 dakikalık tekrar olarak oynatılır. Süre daralırsa düelloda 8 soruda durulabilir, Creative Commons slaytı kısa geçilebilir. Alttaki Mavi/Turuncu puanlar bütün ders boyunca takım yarışması için. Boşluk tuşu ya da kumanda sıradaki cevabı açar, açılacak bir şey yoksa ileri geçer.">
+<section class="slide cover" data-sec="giris" data-notes="Kazanım: BTY.6.4.3 Siber ortamda güvenlik önlemlerini yönetebilme (a risk, b önlem, c bilgi güvenliğinin bileşenleri, ç değerlendirme). Kazanım 2: BTY.6.4.4 Kullanım haklarına göre lisans türlerini karşılaştırabilme (Seviye 5). Zaman planı (2 × 40 dk). 1. ders: Giriş 4 dk, Seviye 1 (riskler) 10 dk, Seviye 2 (önlemler, şifre lab, eşleştirme, profil) 19 dk, Seviye 3 (bileşenler, çark) 7 dk. 2. ders: Seviye 4 (hikâye, vaka) 12 dk, Seviye 5 (lisanslar) 16 dk, sözleşme 2 dk, düello 6 dk, çıkış kartı 4 dk. Süre daralırsa düelloda 8 soruda durulabilir, Creative Commons slaytı kısa geçilebilir. Alttaki Mavi/Turuncu puanlar bütün ders boyunca takım yarışması için. Boşluk tuşu ya da kumanda sıradaki cevabı açar, açılacak bir şey yoksa ileri geçer.">
   <div class="meta">6. sınıf · Bilişim Teknolojileri ve Yazılım<br>BTY.6.4.3 · BTY.6.4.4</div>
   <h1>Siber<br><em>Kalkan</em></h1>
   <p class="sub">Siber ortamdaki riskleri tanı, önlemini al, bilgini koru.</p>
@@ -1099,8 +1117,18 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
   <div class="kick">Seviye 1 · Riskler</div>
   <h2>Zararlı Yazılım Türleri</h2>
   <div class="mal">
-    <div class="troy">
-      <svg width="210" height="170" viewBox="0 0 210 170" aria-hidden="true"><g fill="none" stroke="#b7f22e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M40 120h120v-50H80l-10-30H50l-10 20 10 10h10v50"/><path d="M60 120v30M150 120v30M80 120v30M130 120v30"/><circle cx="70" cy="160" r="8"/><circle cx="140" cy="160" r="8"/><path d="M96 80h40v30H96z"/></g><text x="116" y="102" text-anchor="middle" fill="#fff" font-family="monospace" font-size="18" font-weight="700">.exe</text></svg>
+    <div class="troy" title="Tekrar oynatmak için dokun">
+      <svg class="tscene" viewBox="0 0 356 210" width="356" height="210" aria-hidden="true">
+        <circle cx="34" cy="30" r="13" fill="#f4f1c9"/><circle cx="90" cy="20" r="1.6" fill="#fff"/><circle cx="120" cy="44" r="1.3" fill="#fff"/><circle cx="250" cy="18" r="1.6" fill="#fff"/><circle cx="318" cy="40" r="1.3" fill="#fff"/>
+        <line x1="0" y1="197" x2="356" y2="197" stroke="#3a4170" stroke-width="3"/>
+        <g class="hz"><g fill="none" stroke="#b7f22e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M40 120h120v-50H80l-10-30H50l-10 20 10 10h10v50"/><path d="M60 120v30M150 120v30M80 120v30M130 120v30"/><circle cx="70" cy="160" r="8"/><circle cx="140" cy="160" r="8"/></g>
+          <rect x="96" y="80" width="40" height="30" fill="#000"/>
+          <g class="hatch"><rect x="96" y="80" width="40" height="30" fill="#0d1024" stroke="#b7f22e" stroke-width="6" stroke-linejoin="round"/><text x="-116" y="101" transform="scale(-1 1)" text-anchor="middle" fill="#fff" font-family="monospace" font-size="16" font-weight="700">.exe</text></g></g>
+        <g class="sol s1"><path d="M-7-17a7 7 0 0 1 14 0z" fill="#ff5470"/><circle cx="0" cy="-13" r="5" fill="#ff5470"/><path d="M0-8v9M0 1l-5 8M0 1l5 8M-6-4h12" stroke="#ff5470" stroke-width="3" stroke-linecap="round" fill="none"/></g>
+        <g class="sol s2"><path d="M-7-17a7 7 0 0 1 14 0z" fill="#ff5470"/><circle cx="0" cy="-13" r="5" fill="#ff5470"/><path d="M0-8v9M0 1l-5 8M0 1l5 8M-6-4h12" stroke="#ff5470" stroke-width="3" stroke-linecap="round" fill="none"/></g>
+        <g class="sol s3"><path d="M-7-17a7 7 0 0 1 14 0z" fill="#ff5470"/><circle cx="0" cy="-13" r="5" fill="#ff5470"/><path d="M0-8v9M0 1l-5 8M0 1l5 8M-6-4h12" stroke="#ff5470" stroke-width="3" stroke-linecap="round" fill="none"/></g>
+        <g class="wall"><rect x="146" y="58" width="54" height="139" fill="#2b3466" stroke="#5a64a8" stroke-width="2"/><path d="M146 58v-12h10v12M164 58v-12h10v12M182 58v-12h10v12" fill="#2b3466" stroke="#5a64a8" stroke-width="2"/><path d="M146 90h54M146 122h54M146 154h54M173 58v32M159 90v32M187 90v32M173 122v32" stroke="#3d478a" stroke-width="2"/><path d="M157 197v-40a16 16 0 0 1 32 0v40z" fill="#141a3a"/></g>
+      </svg>
       <p>Efsaneye göre Truvalılar, hediye sandıkları dev bir tahta atı şehre aldı. Gece atın içinden <b>askerler</b> çıktı.</p>
       <p>Bilgisayardaki <b>Truva atı</b> da böyledir: "bedava oyun hilesi" gibi görünür, içinden zararlı yazılım çıkar.</p>
     </div>
@@ -1247,16 +1275,6 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
       <button class="tog safe" data-t="mfa"><span><b>İki faktörlü doğrulama</b><small>Şifre çalınsa bile hesap korunur.</small></span><span class="sw"></span></button>
     </div>
     <div class="gauge" id="gauge"><span class="gl">KALKAN</span><span class="pct" id="gpct">0%</span><div class="gbar"><i id="gbar" style="height:0%"></i></div><span class="gm" id="gmsg">Profil çok açık!</span></div>
-  </div>
-</section>
-
-<!-- 14 HIZLI TUR -->
-<section class="slide" data-sec="b" data-notes="Esnek etkinlik (yaklaşık 5 dk): 1. derste zaman kalırsa ya da 2. dersin başında tekrar olarak oynatılır. Hızlı tur. Sınıfı iki takıma ayır (Mavi, Turuncu). Her ifadede sırayla bir takım cevap verir; doğruysa alttaki çubuktan o takıma +1 ver. Her ifade için 15 saniye var. Açıklamayı mutlaka oku: kilit simgesi bağlantının şifreli olduğunu gösterir ama sitenin güvenilir olduğunu tek başına kanıtlamaz.">
-  <div class="kick">Etkinlik · Hızlı tur</div>
-  <h2>Doğru mu, Yanlış mı?</h2>
-  <div class="tf">
-    <div class="tfcard" id="tfcard"><span class="no" id="tfno">1 / 10</span><div class="st" id="tfst"></div><div class="tfbtns"><button class="d" data-v="1">DOĞRU</button><button class="y" data-v="0">YANLIŞ</button></div><div class="tfres" id="tfres"></div></div>
-    <div class="tfside"><span class="lbl2">SÜRE</span><div class="tbar"><i id="tfbar"></i></div><span class="big" id="tfsec">15</span><span class="lbl2">DOĞRU SAYISI</span><span class="big" id="tfok">0</span><button class="tfnext" id="tfnext">Sonraki →</button></div>
   </div>
 </section>
 
@@ -1459,17 +1477,8 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
   <div class="pldone" id="pldone">0 / 6 madde imzalandı</div>
 </section>
 
-<!-- 22 DÜELLO SEVİYE -->
-<section class="slide level" data-sec="lab" data-notes="Takım düellosu. Sınıfı iki takıma ayır. Bir sonraki slaytta sorular tek tek gelir. Yaklaşık 6 dakika; süre azsa 8. soruda durup sonucu göster.">
-  <span class="big2">VS</span>
-  <div class="lv">FİNAL</div>
-  <h2>Takım Düellosu</h2>
-  <div class="kz">Mavi takım ile Turuncu takım karşı karşıya. 12 soru, her doğru cevap 1 puan.</div>
-  <div class="go">▶ BAŞLA</div>
-</section>
-
 <!-- 23 DÜELLO -->
-<section class="slide" data-sec="lab" data-notes="Sorular sırayla gelir. Takımlar dönüşümlü cevap verir; cevabı veren takımın seçtiği şıkka dokun, doğruysa o takıma +1 ver. Puanlar alttaki çubuktaki puanlarla aynıdır, bütün ders boyunca birikir. Yanlış verilen puanı − ile geri alabilirsin.">
+<section class="slide" data-sec="lab" data-notes="Takım düellosu, yaklaşık 6 dakika. Sınıfı iki takıma ayır (Mavi, Turuncu). Süre azsa 8. soruda durup sonucu göster. Sorular sırayla gelir. Takımlar dönüşümlü cevap verir; cevabı veren takımın seçtiği şıkka dokun, doğruysa o takıma +1 ver. Puanlar alttaki çubuktaki puanlarla aynıdır, bütün ders boyunca birikir. Yanlış verilen puanı − ile geri alabilirsin.">
   <div class="kick">Final · Takım düellosu</div>
   <h2>Siber Kalkan Düellosu</h2>
   <div class="duel">
@@ -1873,5 +1882,12 @@ $$(".ccb").forEach(b=>b.addEventListener("click",e=>{e.stopPropagation();if(b.cl
 $("#resetAns").addEventListener("click",()=>{$$(".ccb:not(.lock)").forEach(b=>b.classList.remove("on"));$("#ccq").classList.remove("open");paint()});
 $("#ccq").addEventListener("click",e=>{e.stopPropagation();$("#ccq").classList.toggle("open")});
 paint()})();
+
+/* ---------- Truva sahnesi ---------- */
+(function(){const t=document.querySelector(".troy");if(!t)return;const sl=t.closest(".slide");
+function play(){t.classList.remove("play");void t.offsetWidth;t.classList.add("play")}
+let was=false;new MutationObserver(()=>{const on=sl.classList.contains("on");if(on&&!was)play();if(!on)t.classList.remove("play");was=on}).observe(sl,{attributes:true,attributeFilter:["class"]});
+if(sl.classList.contains("on")){was=true;play()}
+t.addEventListener("click",e=>{e.stopPropagation();play()});})();
 </script>
 </body></html>
