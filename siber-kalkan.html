@@ -1112,6 +1112,11 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
 .slide.level.on .dots i:nth-child(2){animation-delay:.1s}.slide.level.on .dots i:nth-child(3){animation-delay:.2s}.slide.level.on .dots i:nth-child(4){animation-delay:.3s}.slide.level.on .dots i:nth-child(5){animation-delay:.4s}
 @keyframes dotin{from{transform:scaleX(0);transform-origin:left}to{transform:none}}
 .level h2{text-shadow:0 0 40px color-mix(in srgb,var(--sc) 45%,transparent)}
+/* 5 sütunlu lisans tablosu */
+.lt{font-size:24px}
+.lt td:first-child{white-space:nowrap}
+.lt td,.lt th{padding:12px 10px}
+.lt .yn{min-width:150px}
 </style>
 
 <div class="deck">
@@ -1460,32 +1465,32 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
 </section>
 
 <!-- L2 LİSANS TÜRLERİ -->
-<section class="slide" data-sec="e" data-notes="Dört yazılım lisansı ve bir eser lisansı. Örnekleri sınıftan da iste: kullandıkları programların hangi türde olduğunu tahmin etsinler. Açık kaynakta kaynak kodu, programın tarifi gibidir; herkes görebilir ve geliştirebilir. Creative Commons yazılım için değil; görsel, müzik ve yazı gibi eserler içindir.">
+<section class="slide" data-sec="e" data-notes="Beş yazılım lisansı: ticari, ücretsiz, deneme, demo, açık kaynak. Örnekleri sınıftan da iste: kullandıkları programların hangi türde olduğunu tahmin etsinler. Deneme ile demo karıştırılır: deneme sürümü tam programı belli bir süre kullandırır; demo ise programın ya da oyunun yalnızca bir bölümünü açar, kalanı için tam sürüm satın alınır. Açık kaynakta kaynak kodu, programın tarifi gibidir; herkes görebilir ve geliştirebilir. Creative Commons yazılım lisansı değildir, ayrı slaytta anlatılır.">
   <div class="kick">Seviye 5 · Lisanslar</div>
   <h2>Lisans Türleri</h2>
   <p class="lead"><b>Kaynak kodu</b>, programcıların yazdığı komutlardır; programın tarifi gibidir. Lisans, bu tarifi görüp değiştirip değiştiremeyeceğini de belirler.</p>
   <div class="lic">
     <div class="card" style="--sc:var(--red)"><span class="tag">ÜCRETLİ</span><span class="lic-ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/><path d="M2 3h3l2.5 12h12L21 7H6"/></svg></span><h3>Ticari lisans</h3><p class="small">Satın alınarak kullanılır. Kopyalanıp başkasına verilemez.</p><span class="ex">Ör. Microsoft Office, Photoshop</span></div>
     <div class="card" style="--sc:var(--blue)"><span class="tag">ÜCRETSİZ</span><span class="lic-ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v4H3zM5 12v9h14v-9M12 8v13"/><path d="M12 8C10 4 6.5 4 7 6.5S10 8 12 8zm0 0c2-4 5.5-4 5-1.5S14 8 12 8z"/></svg></span><h3>Ücretsiz yazılım</h3><p class="small">Para ödemeden kullanılır ama kaynak kodu kapalıdır, değiştirilemez.</p><span class="ex">Ör. WhatsApp, Google Chrome</span></div>
-    <div class="card" style="--sc:var(--mustard)"><span class="tag">SÜRELİ</span><span class="lic-ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12M6 22h12M7 2v3l5 7 5-7V2M7 22v-3l5-7 5 7v3"/></svg></span><h3>Deneme sürümü</h3><p class="small">Belli bir süre ya da kısıtlı özellikle ücretsizdir, sonra satın alınır. Kaynak kodu kapalıdır.</p><span class="ex">Ör. "30 gün ücretsiz dene"</span></div>
+    <div class="card" style="--sc:var(--mustard)"><span class="tag">SÜRELİ</span><span class="lic-ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12M6 22h12M7 2v3l5 7 5-7V2M7 22v-3l5-7 5 7v3"/></svg></span><h3>Deneme sürümü</h3><p class="small">Tam program belli bir süre ücretsiz kullanılır, süre bitince satın alınır. Kaynak kodu kapalıdır.</p><span class="ex">Ör. "30 gün ücretsiz dene"</span></div>
+    <div class="card" style="--sc:var(--violet)"><span class="tag">KISITLI</span><span class="lic-ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><path d="M17.3 5H6.7a4 4 0 0 0-4 3.6L2 15a3 3 0 0 0 5.4 2L9 15h6l1.6 2a3 3 0 0 0 5.4-2l-.7-6.4a4 4 0 0 0-4-3.6z"/></svg></span><h3>Demo</h3><p class="small">Programın ya da oyunun yalnızca bir bölümü ücretsizdir. Kilitli bölümler için tam sürüm satın alınır. Kaynak kodu kapalıdır.</p><span class="ex">Ör. sadece ilk bölümü oynanan oyun</span></div>
     <div class="card" style="--sc:var(--green)"><span class="tag">AÇIK</span><span class="lic-ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><h3>Açık kaynak</h3><p class="small">Genellikle ücretsizdir. Kaynak kodu herkese açıktır; incelenebilir, değiştirilebilir, paylaşılabilir.</p><span class="ex">Ör. Firefox, LibreOffice, VLC</span></div>
-    <div class="card" style="--sc:var(--violet)"><span class="tag">ESER</span><span class="lic-ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3z"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m3 17 5-5 4 4 3-3 6 6"/></svg></span><h3>Creative Commons</h3><p class="small">Görsel, müzik ve yazılar için. Eser sahibi hangi izinleri verdiğini simgelerle belirtir.</p><span class="ex">Ör. CC BY: adını vererek kullan</span></div>
   </div>
 </section>
 
 <!-- L3 KARŞILAŞTIRMA -->
-<section class="slide" data-sec="e" data-notes="BTY.6.4.4 b ve c: benzerlik ve farklılık. Her hücreye dokunmadan önce sınıfa sor. Tablo dolunca alttaki iki soruyu sor. Benzerlik: hepsi yasal kullanım izni verir ve kurallarına uymak gerekir; ücretsiz yazılım ile açık kaynak para istemez. Farklılık: para, kaynak kodunun açık olup olmaması, değiştirme ve paylaşma izni.">
+<section class="slide" data-sec="e" data-notes="BTY.6.4.4 b ve c: benzerlik ve farklılık. Her hücreye dokunmadan önce sınıfa sor. Tablo dolunca alttaki iki soruyu sor. Benzerlik: hepsi yasal kullanım izni verir ve kurallarına uymak gerekir; ücretsiz yazılım ile açık kaynak para istemez; deneme ve demo satın almadan önce tanımak içindir. Farklılık: para, kaynak kodunun açık olup olmaması, değiştirme ve paylaşma izni.">
   <div class="kick">Etkinlik · Karşılaştır</div>
   <h2>Lisansları Karşılaştıralım</h2>
   <table class="lt">
-    <tr><th></th><th>Ticari</th><th>Ücretsiz</th><th>Deneme</th><th>Açık kaynak</th></tr>
-    <tr><td><b>Para ödenir mi?</b></td><td><span class="yn tap y">Evet</span></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap m">Süre bitince</span></td><td><span class="yn tap n">Hayır</span></td></tr>
-    <tr><td><b>Kaynak kodu açık mı?</b></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap y">Evet</span></td></tr>
-    <tr><td><b>Değiştirilebilir mi?</b></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap y">Evet</span></td></tr>
-    <tr><td><b>Başkasıyla paylaşılabilir mi?</b></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap m">Çoğu zaman</span></td><td><span class="yn tap m">Çoğu zaman</span></td><td><span class="yn tap y">Evet</span></td></tr>
+    <tr><th></th><th>Ticari</th><th>Ücretsiz</th><th>Deneme</th><th>Demo</th><th>Açık kaynak</th></tr>
+    <tr><td><b>Para ödenir mi?</b></td><td><span class="yn tap y">Evet</span></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap m">Süre bitince</span></td><td><span class="yn tap m">Tam sürüm için</span></td><td><span class="yn tap n">Hayır</span></td></tr>
+    <tr><td><b>Kaynak kodu açık mı?</b></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap y">Evet</span></td></tr>
+    <tr><td><b>Değiştirilebilir mi?</b></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap y">Evet</span></td></tr>
+    <tr><td><b>Başkasıyla paylaşılabilir mi?</b></td><td><span class="yn tap n">Hayır</span></td><td><span class="yn tap m">Çoğu zaman</span></td><td><span class="yn tap m">Çoğu zaman</span></td><td><span class="yn tap m">Çoğu zaman</span></td><td><span class="yn tap y">Evet</span></td></tr>
   </table>
   <div class="grid2" style="gap:18px">
-    <button class="blank block" style="--sc:var(--green)"><span class="ph">Benzerlikleri neler?</span><span class="a">Hepsi programı <b>yasal</b> olarak kullanma izni verir ve hepsinin <b>kurallarına uymak</b> gerekir. Ücretsiz yazılım ile açık kaynak para istemez.</span></button>
+    <button class="blank block" style="--sc:var(--green)"><span class="ph">Benzerlikleri neler?</span><span class="a">Hepsi programı <b>yasal</b> olarak kullanma izni verir ve hepsinin <b>kurallarına uymak</b> gerekir. Ücretsiz yazılım ile açık kaynak para istemez. Deneme ve demo, satın almadan önce programı tanımak içindir.</span></button>
     <button class="blank block" style="--sc:var(--red)"><span class="ph">Farkları neler?</span><span class="a"><b>Para</b> istenip istenmemesi, <b>kaynak kodunun</b> açık olup olmaması, <b>değiştirme</b> ve <b>paylaşma</b> izni.</span></button>
   </div>
 </section>
@@ -1495,21 +1500,22 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
   <div class="kick">Etkinlik · Eşleştir</div>
   <h2>Bu Hangi Lisans?</h2>
   <div class="sort">
-    <div class="tray"><button class="chip" data-k="t">Mağazadan satın alınan tasarım programı</button><button class="chip" data-k="d">30 gün sonra "Satın al" diyen video programı</button><button class="chip" data-k="a">Kodunu herkesin görüp geliştirebildiği program</button><button class="chip" data-k="u">Para istemeyen ama kodu kapalı mesajlaşma uygulaması</button><button class="chip" data-k="c">"Adımı yazarak kullanabilirsin" diyen fotoğraf</button><button class="chip" data-k="d">Bazı özellikleri kilitli, "Tam sürüme geç" diyen oyun</button><button class="chip" data-k="a">Gönüllülerin birlikte yazdığı ofis programı</button><button class="chip" data-k="t">Kutusunda tek bilgisayar lisansı yazan program</button></div>
+    <div class="tray"><button class="chip" data-k="t">Mağazadan satın alınan tasarım programı</button><button class="chip" data-k="d">30 gün sonra "Satın al" diyen video programı</button><button class="chip" data-k="a">Kodunu herkesin görüp geliştirebildiği program</button><button class="chip" data-k="u">Para istemeyen ama kodu kapalı mesajlaşma uygulaması</button><button class="chip" data-k="m">Sadece ilk bölümü oynanabilen oyun</button><button class="chip" data-k="m">Bazı bölümleri kilitli, "Tam sürümü satın al" diyen oyun</button><button class="chip" data-k="a">Gönüllülerin birlikte yazdığı ofis programı</button><button class="chip" data-k="t">Kutusunda tek bilgisayar lisansı yazan program</button></div>
     <div class="bins" style="grid-template-columns:repeat(5,1fr)">
       <div class="bin" data-k="t" style="--bc:var(--red)"><b>Ticari</b><div class="got"></div></div>
       <div class="bin" data-k="u" style="--bc:var(--blue)"><b>Ücretsiz</b><div class="got"></div></div>
       <div class="bin" data-k="d" style="--bc:var(--mustard)"><b>Deneme</b><div class="got"></div></div>
+      <div class="bin" data-k="m" style="--bc:var(--violet)"><b>Demo</b><div class="got"></div></div>
       <div class="bin" data-k="a" style="--bc:var(--green)"><b>Açık kaynak</b><div class="got"></div></div>
-      <div class="bin" data-k="c" style="--bc:var(--violet)"><b>Creative Commons</b><div class="got"></div></div>
     </div>
   </div>
 </section>
 
 <!-- L5 CC -->
-<section class="slide" data-sec="e" data-notes="Creative Commons simgeleri. Simgelere dokunarak bir lisans oluştur; sağda ne anlama geldiği ve okul afişinde kullanılıp kullanılamayacağı yazar. Kurallar: BY her CC lisansında vardır (adını ver). NC: ticari kullanma (satış, reklam yok). ND: değiştirme. SA: değiştirirsen aynı lisansla paylaş. ND ve SA birlikte seçilemez. Okul afişi ticari değildir; ama afiş için fotoğraf kırpılırsa ND'ye uyulmamış olur.">
-  <div class="kick">Etkinlik · Lisans oluştur</div>
-  <h2>Creative Commons Simgeleri</h2>
+<section class="slide" data-sec="e" data-notes="Creative Commons ayrı bir başlıktır: yazılım için değil, görsel, müzik ve yazı gibi eserler içindir; yukarıdaki lisans türleri tablosuna dahil değildir. Nerede görülür: Wikipedia görselleri, ücretsiz fotoğraf ve müzik siteleri. Simgelere dokunarak bir lisans oluştur; sağda ne anlama geldiği ve okul afişinde kullanılıp kullanılamayacağı yazar. Kurallar: BY her CC lisansında vardır (adını ver). NC: ticari kullanma (satış, reklam yok). ND: değiştirme. SA: değiştirirsen aynı lisansla paylaş. ND ve SA birlikte seçilemez. Okul afişi ticari değildir; ama afiş için fotoğraf kırpılırsa ND'ye uyulmamış olur.">
+  <div class="kick">Seviye 5 · Eser lisansı</div>
+  <h2>Creative Commons: Eserlerin Lisansı</h2>
+  <p class="lead">Yazılım lisansları programlar içindir. <b>Fotoğraf, müzik, çizim ve yazı</b> gibi eserler için ayrı bir lisans kullanılır: <b>Creative Commons (CC)</b>. Eser sahibi hangi izinleri verdiğini simgelerle belirtir. Simgelere dokunarak bir lisans oluştur.</p>
   <div class="ccw">
     <div class="ccbtns">
       <button class="ccb on lock" data-cc="BY"><b>BY</b><svg class="ccg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="8" r="2.2"/><path d="M8.5 18v-4a3.5 3.5 0 0 1 7 0v4"/></svg><span>Adını ver</span><small>Her CC lisansında var</small></button>
@@ -1921,7 +1927,7 @@ const DQ=[
  ["Site çöktüğü için EBA'ya girememek hangi bileşenin bozulmasıdır?",["Bütünlük","Gizlilik","Erişilebilirlik"],2,""],
  ["Kafede şifresiz Wi-Fi'a bağlısın. Hangisini yapmamalısın?",["Hava durumuna bakmak","Şifreni ve kart bilgini girmek","Haber okumak"],1,"Gerekirse mobil veri kullan."],
  ["Kaynak kodu herkese açık olan, değiştirilip paylaşılabilen yazılım lisansı hangisi?",["Deneme sürümü","Açık kaynak","Ticari lisans"],1,""],
- ["Belli bir süre ücretsiz olup sonra satın alınması istenen yazılım hangisi?",["Deneme sürümü","Açık kaynak","Ücretsiz yazılım"],0,""]];
+ ["Tam programı 30 gün ücretsiz kullandırıp sonra satın almanı isteyen yazılım hangisi?",["Deneme sürümü","Demo","Ücretsiz yazılım"],0,"Demo ise süreyle değil, kilitli bölümlerle sınırlıdır."]];
 let dqi=0;const dqDone={};
 function dqShow(){const q=DQ[dqi];$("#dqn").textContent=`SORU ${dqi+1} / ${DQ.length}`;$("#dqturn").textContent=`Sıra: ${dqi%2?"Turuncu":"Mavi"} takım`;$("#dqt").textContent=q[0];$("#dqx").textContent="";
   const o=$("#dqo");o.innerHTML="";q[1].forEach((t,i)=>{const b=document.createElement("button");b.className="opt";b.innerHTML=`<i>${"ABC"[i]}</i><span>${t}</span>`;
