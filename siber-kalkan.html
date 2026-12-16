@@ -1040,22 +1040,78 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
 .ccq{cursor:pointer}.ccq .cch{font-style:normal;color:#b7f22e;font-weight:700}.ccq:not(.open) #ccans{display:none}.ccq.open .cch{display:none}
 
 /* Truva sahnesi */
-.troy{cursor:pointer}
-.tscene{align-self:center;max-width:100%;height:auto;overflow:hidden}
-.tscene .hz{transform:translate(10px,69px) scale(-.75,.75)}
-.tscene .hatch{transform-box:fill-box;transform-origin:50% 100%}
-.tscene .sol{opacity:0;transform:translate(291px,140px)}
-.troy.play .hz{animation:tz 2.8s cubic-bezier(.45,.05,.35,1) .3s forwards}
-.troy.play .hatch{animation:th .45s ease-out 3.2s forwards}
-.troy.play .s1{animation:ts1 .9s ease-in-out 3.6s forwards}
-.troy.play .s2{animation:ts2 .9s ease-in-out 4.0s forwards}
-.troy.play .s3{animation:ts3 .9s ease-in-out 4.4s forwards}
-@keyframes tz{0%{transform:translate(10px,69px) scale(-.75,.75)}20%{transform:translate(80px,67px) scale(-.75,.75)}40%{transform:translate(150px,69px) scale(-.75,.75)}60%{transform:translate(230px,67px) scale(-.75,.75)}80%{transform:translate(310px,69px) scale(-.75,.75)}100%{transform:translate(378px,69px) scale(-.75,.75)}}
-@keyframes th{to{transform:translateY(-22px) rotate(-25deg);opacity:0}}
-@keyframes ts1{0%{opacity:0;transform:translate(291px,140px)}30%{opacity:1;transform:translate(280px,108px)}100%{opacity:1;transform:translate(212px,188px)}}
-@keyframes ts2{0%{opacity:0;transform:translate(291px,140px)}30%{opacity:1;transform:translate(286px,104px)}100%{opacity:1;transform:translate(230px,188px)}}
-@keyframes ts3{0%{opacity:0;transform:translate(291px,140px)}30%{opacity:1;transform:translate(292px,100px)}100%{opacity:1;transform:translate(248px,188px)}}
-@media (prefers-reduced-motion:reduce){.troy.play .hz,.troy.play .hatch,.troy.play .sol{animation-duration:.01s;animation-delay:0s}}
+.troy{cursor:pointer;padding:18px 18px 24px}
+.troy p{padding:0 6px}
+.tscene{display:block;width:100%;height:auto;border-radius:10px;overflow:hidden}
+.tscene .hz{transform:translate(-130px,111.5px) scale(.85)}
+.tscene .wheel{transform-box:view-box}
+.tscene .door{transform-box:fill-box;transform-origin:0 50%}
+.tscene .ladder{transform-box:fill-box;transform-origin:50% 0;transform:scaleY(0)}
+.tscene .sol{opacity:0;transform:translate(297px,160px)}
+.tscene .tlabel{opacity:0;transform-box:fill-box;transform-origin:50% 100%}
+.tscene .tw{animation:twk 2.4s ease-in-out infinite}.tscene .d2{animation-delay:.8s}.tscene .d3{animation-delay:1.6s}
+.tscene .fl{animation:flk .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes twk{50%{opacity:.25}}
+@keyframes flk{from{opacity:.75;transform:scale(.92)}to{opacity:1;transform:scale(1.06)}}
+.troy.play .hz{animation:tz 3.2s cubic-bezier(.4,0,.3,1) .3s forwards}
+.troy.play .bob{animation:tb .4s ease-in-out .3s 8 alternate}
+.troy.play .wheel{animation:twh 3.2s cubic-bezier(.4,0,.3,1) .3s forwards}
+.troy.play .door{animation:td .5s ease-out 3.7s forwards}
+.troy.play .ladder{animation:tl .4s ease-out 4.2s forwards}
+.troy.play .s1{animation:ts1 1.4s ease-in-out 4.6s forwards}
+.troy.play .s2{animation:ts2 1.4s ease-in-out 5.1s forwards}
+.troy.play .s3{animation:ts3 1.4s ease-in-out 5.6s forwards}
+.troy.play .walk{animation:tk .18s ease-in-out 6 alternate}
+.troy.play .s1 .walk{animation-delay:5.3s}.troy.play .s2 .walk{animation-delay:5.8s}.troy.play .s3 .walk{animation-delay:6.3s}
+.troy.play .tlabel{animation:tlb .5s cubic-bezier(.3,1.6,.5,1) 7.2s forwards}
+@keyframes tz{from{transform:translate(-130px,111.5px) scale(.85)}to{transform:translate(240px,111.5px) scale(.85)}}
+@keyframes tb{to{transform:translateY(-2px)}}
+@keyframes twh{to{transform:rotate(1080deg)}}
+@keyframes td{to{transform:scaleX(-.15)}}
+@keyframes tl{to{transform:scaleY(1)}}
+@keyframes tk{to{transform:translateY(-2px) rotate(-4deg)}}
+@keyframes ts1{0%{opacity:0;transform:translate(297px,160px)}12%{opacity:1}45%{transform:translate(297px,222px)}100%{opacity:1;transform:translate(178px,222px)}}
+@keyframes ts2{0%{opacity:0;transform:translate(297px,160px)}12%{opacity:1}45%{transform:translate(297px,222px)}100%{opacity:1;transform:translate(198px,222px)}}
+@keyframes ts3{0%{opacity:0;transform:translate(297px,160px)}12%{opacity:1}45%{transform:translate(297px,222px)}100%{opacity:1;transform:translate(218px,222px)}}
+@keyframes tlb{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.troy.play *{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important}}
+
+/* ---------- şıklaştırma ---------- */
+.slide.on :is(.risks,.lic,.mlist,.cia,.exitg,.ccbtns)>*{animation:rise .5s cubic-bezier(.2,.8,.2,1) both}
+.slide.on :is(.risks,.lic,.mlist,.cia,.exitg,.ccbtns)>*:nth-child(2){animation-delay:.07s}
+.slide.on :is(.risks,.lic,.mlist,.cia,.exitg,.ccbtns)>*:nth-child(3){animation-delay:.14s}
+.slide.on :is(.risks,.lic,.mlist,.cia,.exitg,.ccbtns)>*:nth-child(4){animation-delay:.21s}
+.slide.on :is(.risks,.lic,.mlist,.cia,.exitg,.ccbtns)>*:nth-child(5){animation-delay:.28s}
+.slide.on :is(.risks,.lic,.mlist,.cia,.exitg,.ccbtns)>*:nth-child(6){animation-delay:.35s}
+/* zararlı yazılım listesi tüm yüksekliği kullansın */
+.mlist>div{flex:1;font-size:26px;padding:12px 22px}
+.mlist b{font-size:30px}
+/* güvenlik yazılımları */
+.grid4 .card>.ic{width:58px;height:58px;border-radius:12px;background:var(--sc);color:#fff;display:grid;place-items:center;margin-bottom:4px}
+/* lisans kartları */
+.lic .card{position:relative}
+.lic .lic-ic{position:absolute;top:16px;right:16px;color:var(--sc);opacity:.9}
+.lic .lic-ic svg{width:34px;height:34px}
+/* CC glifleri */
+.ccb{position:relative}
+.ccb .ccg{position:absolute;right:18px;bottom:18px;width:84px;height:84px;color:var(--ink);opacity:.18}
+.ccb.on .ccg{color:#fff;opacity:.55}
+.ccb small{max-width:calc(100% - 20px)}
+/* tablo satırları daha ferah */
+.lt td,.lt th{padding-top:16px;padding-bottom:16px}
+/* korsan yazılım: satırlar alanı doldursun */
+.grid2.fill>.rows{display:grid;grid-auto-rows:1fr}
+.grid2.fill>.rows .blank{font-size:26px;height:100%}
+/* hikâye paneli içerik kadar */
+.story .scene3{align-self:start}
+/* seviye ekranları */
+.level::after{content:"";position:absolute;right:-260px;top:-300px;width:1100px;height:1100px;background:radial-gradient(circle,color-mix(in srgb,var(--sc) 30%,transparent),transparent 62%);pointer-events:none}
+.slide.level.on .big2{animation:bigin 1.1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes bigin{from{opacity:0;transform:translateX(80px) scale(.94)}to{opacity:1;transform:none}}
+.slide.level.on .dots i.on{animation:dotin .45s cubic-bezier(.3,1.5,.5,1) both}
+.slide.level.on .dots i:nth-child(2){animation-delay:.1s}.slide.level.on .dots i:nth-child(3){animation-delay:.2s}.slide.level.on .dots i:nth-child(4){animation-delay:.3s}.slide.level.on .dots i:nth-child(5){animation-delay:.4s}
+@keyframes dotin{from{transform:scaleX(0);transform-origin:left}to{transform:none}}
+.level h2{text-shadow:0 0 40px color-mix(in srgb,var(--sc) 45%,transparent)}
 </style>
 
 <div class="deck">
@@ -1118,16 +1174,38 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
   <h2>Zararlı Yazılım Türleri</h2>
   <div class="mal">
     <div class="troy" title="Tekrar oynatmak için dokun">
-      <svg class="tscene" viewBox="0 0 356 210" width="356" height="210" aria-hidden="true">
-        <circle cx="34" cy="30" r="13" fill="#f4f1c9"/><circle cx="90" cy="20" r="1.6" fill="#fff"/><circle cx="120" cy="44" r="1.3" fill="#fff"/><circle cx="250" cy="18" r="1.6" fill="#fff"/><circle cx="318" cy="40" r="1.3" fill="#fff"/>
-        <line x1="0" y1="197" x2="356" y2="197" stroke="#3a4170" stroke-width="3"/>
-        <g class="hz"><g fill="none" stroke="#b7f22e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M40 120h120v-50H80l-10-30H50l-10 20 10 10h10v50"/><path d="M60 120v30M150 120v30M80 120v30M130 120v30"/><circle cx="70" cy="160" r="8"/><circle cx="140" cy="160" r="8"/></g>
-          <rect x="96" y="80" width="40" height="30" fill="#000"/>
-          <g class="hatch"><rect x="96" y="80" width="40" height="30" fill="#0d1024" stroke="#b7f22e" stroke-width="6" stroke-linejoin="round"/><text x="-116" y="101" transform="scale(-1 1)" text-anchor="middle" fill="#fff" font-family="monospace" font-size="16" font-weight="700">.exe</text></g></g>
-        <g class="sol s1"><path d="M-7-17a7 7 0 0 1 14 0z" fill="#ff5470"/><circle cx="0" cy="-13" r="5" fill="#ff5470"/><path d="M0-8v9M0 1l-5 8M0 1l5 8M-6-4h12" stroke="#ff5470" stroke-width="3" stroke-linecap="round" fill="none"/></g>
-        <g class="sol s2"><path d="M-7-17a7 7 0 0 1 14 0z" fill="#ff5470"/><circle cx="0" cy="-13" r="5" fill="#ff5470"/><path d="M0-8v9M0 1l-5 8M0 1l5 8M-6-4h12" stroke="#ff5470" stroke-width="3" stroke-linecap="round" fill="none"/></g>
-        <g class="sol s3"><path d="M-7-17a7 7 0 0 1 14 0z" fill="#ff5470"/><circle cx="0" cy="-13" r="5" fill="#ff5470"/><path d="M0-8v9M0 1l-5 8M0 1l5 8M-6-4h12" stroke="#ff5470" stroke-width="3" stroke-linecap="round" fill="none"/></g>
-        <g class="wall"><rect x="146" y="58" width="54" height="139" fill="#2b3466" stroke="#5a64a8" stroke-width="2"/><path d="M146 58v-12h10v12M164 58v-12h10v12M182 58v-12h10v12" fill="#2b3466" stroke="#5a64a8" stroke-width="2"/><path d="M146 90h54M146 122h54M146 154h54M173 58v32M159 90v32M187 90v32M173 122v32" stroke="#3d478a" stroke-width="2"/><path d="M157 197v-40a16 16 0 0 1 32 0v40z" fill="#141a3a"/></g>
+      <svg class="tscene" viewBox="0 0 360 250" aria-hidden="true">
+        <defs><linearGradient id="tsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070a22"/><stop offset="1" stop-color="#1f2a63"/></linearGradient>
+        <radialGradient id="tmoon"><stop offset="0" stop-color="#fff7d6" stop-opacity=".55"/><stop offset="1" stop-color="#fff7d6" stop-opacity="0"/></radialGradient>
+        <radialGradient id="tfire"><stop offset="0" stop-color="#ffcf4d" stop-opacity=".8"/><stop offset="1" stop-color="#ff7a1a" stop-opacity="0"/></radialGradient>
+        <linearGradient id="twood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0a557"/><stop offset="1" stop-color="#a8682e"/></linearGradient></defs>
+        <rect width="360" height="250" rx="10" fill="url(#tsky)"/>
+        <circle cx="46" cy="42" r="34" fill="url(#tmoon)"/><circle cx="46" cy="42" r="14" fill="#fff4cc"/><circle cx="51" cy="38" r="3" fill="#efe3b0"/>
+        <g fill="#fff"><circle class="tw" cx="104" cy="26" r="1.6"/><circle class="tw d2" cx="132" cy="58" r="1.2"/><circle class="tw d3" cx="226" cy="22" r="1.6"/><circle class="tw" cx="300" cy="48" r="1.3"/><circle class="tw d2" cx="336" cy="18" r="1.5"/><circle class="tw d3" cx="20" cy="96" r="1.1"/></g>
+        <g fill="#18204f"><path d="M214 222v-46l16-14 16 14v46z"/><path d="M252 222v-62h30v62z"/><path d="M288 222v-38l22-18 22 18v38z"/><path d="M338 222v-54h22v54z"/><rect x="262" y="132" width="10" height="28"/><path d="M258 132l9-14 9 14z"/></g>
+        <g fill="#ffcf4d" opacity=".55"><rect x="225" y="186" width="6" height="8"/><rect x="262" y="174" width="6" height="8"/><rect x="306" y="190" width="6" height="8"/></g>
+        <rect x="0" y="222" width="360" height="28" fill="#141a40"/><path d="M0 222h360" stroke="#3a4170" stroke-width="2"/>
+        <g class="hz"><g class="bob">
+          <path d="M18 46q-14 8-9 28" stroke="#8a5626" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <rect x="26" y="66" width="10" height="38" rx="2" fill="#a8682e"/><rect x="42" y="66" width="10" height="38" rx="2" fill="#a8682e"/><rect x="92" y="66" width="10" height="38" rx="2" fill="#a8682e"/><rect x="108" y="66" width="10" height="38" rx="2" fill="#a8682e"/>
+          <rect x="14" y="36" width="104" height="36" rx="15" fill="url(#twood)" stroke="#6b4423" stroke-width="2"/>
+          <path d="M20 48h92M18 60h96" stroke="#8a5626" stroke-width="2"/>
+          <path d="M100 46l10-32q2-8 10-8l14 6q4 4 0 10l-12 3-6 28z" fill="url(#twood)" stroke="#6b4423" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M112 8l2-9 6 8z" fill="#a8682e"/><path d="M110 12l-9 34h5l9-32z" fill="#6b4423"/><circle cx="124" cy="13" r="2.2" fill="#2a1a0a"/>
+          <rect x="52" y="42" width="30" height="22" rx="2" fill="#1a0f05"/>
+          <g class="ladder"><path d="M58 64v62M76 64v62M58 74h18M58 86h18M58 98h18M58 110h18M58 122h18" stroke="#d9b98a" stroke-width="2"/></g>
+          <g class="door"><rect x="52" y="42" width="30" height="22" rx="2" fill="#8a5626" stroke="#5a3616" stroke-width="2"/><text x="67" y="57" text-anchor="middle" fill="#ffe9c2" font-family="monospace" font-size="10" font-weight="700">.exe</text></g>
+          <rect x="4" y="104" width="128" height="10" rx="3" fill="#6b4423"/>
+          <g class="wheel" style="transform-origin:24px 120px"><circle cx="24" cy="120" r="10" fill="#3a2614" stroke="#d9b98a" stroke-width="2.5"/><path d="M14 120h20M24 110v20" stroke="#d9b98a" stroke-width="2"/></g>
+          <g class="wheel" style="transform-origin:112px 120px"><circle cx="112" cy="120" r="10" fill="#3a2614" stroke="#d9b98a" stroke-width="2.5"/><path d="M102 120h20M112 110v20" stroke="#d9b98a" stroke-width="2"/></g>
+        </g></g>
+        <g class="wall" transform="translate(-38 0)"><rect x="138" y="70" width="64" height="152" fill="#2b3466" stroke="#5a64a8" stroke-width="2"/><path d="M138 70v-14h12v14M164 70v-14h12v14M190 70v-14h12v14" fill="#2b3466" stroke="#5a64a8" stroke-width="2"/>
+          <path d="M138 100h64M138 130h64M138 160h64M138 190h64M170 70v30M154 100v30M186 100v30M170 130v30M154 160v30M186 160v30M170 190v32" stroke="#3d478a" stroke-width="2"/>
+          <path d="M152 222v-46a18 18 0 0 1 36 0v46z" fill="#0d1230"/><path d="M164 86h12v8h-12z" fill="#0d1230"/>
+          <circle cx="146" cy="150" r="16" fill="url(#tfire)" class="fl"/><circle cx="194" cy="150" r="16" fill="url(#tfire)" class="fl d2"/>
+          <path d="M146 156v10M194 156v10" stroke="#6b4423" stroke-width="3"/><path class="fl" d="M146 156c-4-4-2-9 0-12 2 3 4 8 0 12z" fill="#ffb02e"/><path class="fl d2" d="M194 156c-4-4-2-9 0-12 2 3 4 8 0 12z" fill="#ffb02e"/></g>
+        <g class="sol s1"><g class="walk"><path d="M-4-26q3-9 9-4" stroke="#ffcf4d" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M-6-19a6 6 0 0 1 12 0z" fill="#ff5470"/><circle cx="0" cy="-16" r="4.2" fill="#ffd9b0"/><path d="M0-11v8M0-3l-4 7M0-3l4 7" stroke="#ff5470" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="-5" cy="-7" r="4.5" fill="#c81d4a" stroke="#ffcf4d" stroke-width="1.5"/><path d="M5-22v24" stroke="#ddd" stroke-width="1.6"/><path d="M5-25l-2 4h4z" fill="#ddd"/></g></g><g class="sol s2"><g class="walk"><path d="M-4-26q3-9 9-4" stroke="#ffcf4d" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M-6-19a6 6 0 0 1 12 0z" fill="#ff5470"/><circle cx="0" cy="-16" r="4.2" fill="#ffd9b0"/><path d="M0-11v8M0-3l-4 7M0-3l4 7" stroke="#ff5470" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="-5" cy="-7" r="4.5" fill="#c81d4a" stroke="#ffcf4d" stroke-width="1.5"/><path d="M5-22v24" stroke="#ddd" stroke-width="1.6"/><path d="M5-25l-2 4h4z" fill="#ddd"/></g></g><g class="sol s3"><g class="walk"><path d="M-4-26q3-9 9-4" stroke="#ffcf4d" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M-6-19a6 6 0 0 1 12 0z" fill="#ff5470"/><circle cx="0" cy="-16" r="4.2" fill="#ffd9b0"/><path d="M0-11v8M0-3l-4 7M0-3l4 7" stroke="#ff5470" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="-5" cy="-7" r="4.5" fill="#c81d4a" stroke="#ffcf4d" stroke-width="1.5"/><path d="M5-22v24" stroke="#ddd" stroke-width="1.6"/><path d="M5-25l-2 4h4z" fill="#ddd"/></g></g>
+        <g class="tlabel"><path d="M191 138l7 8 7-8z" fill="#ff5470"/><rect x="170" y="114" width="122" height="25" rx="12.5" fill="#ff5470"/><text x="231" y="131" text-anchor="middle" fill="#fff" font-family="JetBrains Mono,monospace" font-size="11.5" font-weight="700" letter-spacing="1">ZARARLI YAZILIM</text></g>
       </svg>
       <p>Efsaneye göre Truvalılar, hediye sandıkları dev bir tahta atı şehre aldı. Gece atın içinden <b>askerler</b> çıktı.</p>
       <p>Bilgisayardaki <b>Truva atı</b> da böyledir: "bedava oyun hilesi" gibi görünür, içinden zararlı yazılım çıkar.</p>
@@ -1237,10 +1315,10 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
   <div class="kick">Seviye 2 · Önlemler</div>
   <h2>Güvenlik Yazılımları</h2>
   <div class="grid4 fill">
-    <div class="card"><h3>Antivirüs</h3><p class="small">Zararlı yazılımları tarar, bulur ve temizler.</p><p class="small do"><b>Sen:</b> Açık ve güncel tut, indirdiğin dosyayı tarat.</p><span class="ex">Bilgisayarın <b>doktoru</b> gibi</span></div>
-    <div class="card"><h3>Güvenlik duvarı</h3><p class="small">Bilgisayara girip çıkan bağlantıları denetler, şüpheli olanları engeller.</p><p class="small do"><b>Sen:</b> Kapatma; bir program izin isterse bir büyüğüne sor.</p><span class="ex">Kapıdaki <b>güvenlik görevlisi</b> gibi</span></div>
-    <div class="card"><h3>Şifreleme</h3><p class="small">Bilgiyi yalnızca anahtarı olanın okuyabileceği bir biçime çevirir.</p><p class="small do"><b>Sen:</b> Şifre girmeden önce adreste kilidi ara.</p><span class="ex"><b>Gizli dil</b> gibi: <code style="font-family:var(--f-mono)">Merhaba → Xq7#pL2</code></span></div>
-    <div class="card"><h3>Güncelleme</h3><p class="small">Programlardaki güvenlik açıklarını kapatır.</p><p class="small do"><b>Sen:</b> Güncelleme gelince ertelemeden yükle.</p><span class="ex">Kapıdaki <b>çatlağı onarmak</b> gibi</span></div>
+    <div class="card"><span class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Antivirüs</h3><p class="small">Zararlı yazılımları tarar, bulur ve temizler.</p><p class="small do"><b>Sen:</b> Açık ve güncel tut, indirdiğin dosyayı tarat.</p><span class="ex">Bilgisayarın <b>doktoru</b> gibi</span></div>
+    <div class="card"><span class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3zM3 10h18M3 15h18M9 5v5M15 10v5M9 15v4"/></svg></span><h3>Güvenlik duvarı</h3><p class="small">Bilgisayara girip çıkan bağlantıları denetler, şüpheli olanları engeller.</p><p class="small do"><b>Sen:</b> Kapatma; bir program izin isterse bir büyüğüne sor.</p><span class="ex">Kapıdaki <b>güvenlik görevlisi</b> gibi</span></div>
+    <div class="card"><span class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="3.5"/><path d="m10 13 9-9M16 7l2 2M14 9l2 2"/></svg></span><h3>Şifreleme</h3><p class="small">Bilgiyi yalnızca anahtarı olanın okuyabileceği bir biçime çevirir.</p><p class="small do"><b>Sen:</b> Şifre girmeden önce adreste kilidi ara.</p><span class="ex"><b>Gizli dil</b> gibi: <code style="font-family:var(--f-mono)">Merhaba → Xq7#pL2</code></span></div>
+    <div class="card"><span class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></span><h3>Güncelleme</h3><p class="small">Programlardaki güvenlik açıklarını kapatır.</p><p class="small do"><b>Sen:</b> Güncelleme gelince ertelemeden yükle.</p><span class="ex">Kapıdaki <b>çatlağı onarmak</b> gibi</span></div>
   </div>
 </section>
 
@@ -1386,11 +1464,11 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
   <div class="kick">Seviye 5 · Lisanslar</div>
   <h2>Lisans Türleri</h2>
   <div class="lic">
-    <div class="card" style="--sc:var(--red)"><span class="tag">ÜCRETLİ</span><h3>Ticari lisans</h3><p class="small">Satın alınarak kullanılır. Kopyalanıp başkasına verilemez.</p><span class="ex">Ör. Microsoft Office, Photoshop</span></div>
-    <div class="card" style="--sc:var(--blue)"><span class="tag">ÜCRETSİZ</span><h3>Ücretsiz yazılım</h3><p class="small">Para ödemeden kullanılır ama kaynak kodu kapalıdır, değiştirilemez.</p><span class="ex">Ör. WhatsApp, Google Chrome</span></div>
-    <div class="card" style="--sc:var(--mustard)"><span class="tag">SÜRELİ</span><h3>Deneme sürümü</h3><p class="small">Belli bir süre ya da kısıtlı özellikle ücretsizdir, sonra satın alınır.</p><span class="ex">Ör. "30 gün ücretsiz dene"</span></div>
-    <div class="card" style="--sc:var(--green)"><span class="tag">AÇIK</span><h3>Açık kaynak</h3><p class="small">Genellikle ücretsizdir. Kaynak kodu herkese açıktır; incelenebilir, değiştirilebilir, paylaşılabilir.</p><span class="ex">Ör. Firefox, LibreOffice, VLC</span></div>
-    <div class="card" style="--sc:var(--violet)"><span class="tag">ESER</span><h3>Creative Commons</h3><p class="small">Görsel, müzik ve yazılar için. Eser sahibi hangi izinleri verdiğini simgelerle belirtir.</p><span class="ex">Ör. CC BY: adını vererek kullan</span></div>
+    <div class="card" style="--sc:var(--red)"><span class="tag">ÜCRETLİ</span><span class="lic-ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/><path d="M2 3h3l2.5 12h12L21 7H6"/></svg></span><h3>Ticari lisans</h3><p class="small">Satın alınarak kullanılır. Kopyalanıp başkasına verilemez.</p><span class="ex">Ör. Microsoft Office, Photoshop</span></div>
+    <div class="card" style="--sc:var(--blue)"><span class="tag">ÜCRETSİZ</span><span class="lic-ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v4H3zM5 12v9h14v-9M12 8v13"/><path d="M12 8C10 4 6.5 4 7 6.5S10 8 12 8zm0 0c2-4 5.5-4 5-1.5S14 8 12 8z"/></svg></span><h3>Ücretsiz yazılım</h3><p class="small">Para ödemeden kullanılır ama kaynak kodu kapalıdır, değiştirilemez.</p><span class="ex">Ör. WhatsApp, Google Chrome</span></div>
+    <div class="card" style="--sc:var(--mustard)"><span class="tag">SÜRELİ</span><span class="lic-ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12M6 22h12M7 2v3l5 7 5-7V2M7 22v-3l5-7 5 7v3"/></svg></span><h3>Deneme sürümü</h3><p class="small">Belli bir süre ya da kısıtlı özellikle ücretsizdir, sonra satın alınır.</p><span class="ex">Ör. "30 gün ücretsiz dene"</span></div>
+    <div class="card" style="--sc:var(--green)"><span class="tag">AÇIK</span><span class="lic-ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><h3>Açık kaynak</h3><p class="small">Genellikle ücretsizdir. Kaynak kodu herkese açıktır; incelenebilir, değiştirilebilir, paylaşılabilir.</p><span class="ex">Ör. Firefox, LibreOffice, VLC</span></div>
+    <div class="card" style="--sc:var(--violet)"><span class="tag">ESER</span><span class="lic-ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3z"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m3 17 5-5 4 4 3-3 6 6"/></svg></span><h3>Creative Commons</h3><p class="small">Görsel, müzik ve yazılar için. Eser sahibi hangi izinleri verdiğini simgelerle belirtir.</p><span class="ex">Ör. CC BY: adını vererek kullan</span></div>
   </div>
 </section>
 
@@ -1433,10 +1511,10 @@ h3{font-family:var(--f-display);font-weight:700;font-stretch:100%}
   <h2>Creative Commons Simgeleri</h2>
   <div class="ccw">
     <div class="ccbtns">
-      <button class="ccb on lock" data-cc="BY"><b>BY</b><span>Adını ver</span><small>Her CC lisansında var</small></button>
-      <button class="ccb" data-cc="NC"><b>NC</b><span>Ticari kullanma</span><small>Satış ve reklam yok</small></button>
-      <button class="ccb" data-cc="ND"><b>ND</b><span>Değiştirme</span><small>Olduğu gibi kullan</small></button>
-      <button class="ccb" data-cc="SA"><b>SA</b><span>Aynı lisansla paylaş</span><small>Değiştirirsen aynı izinle paylaş</small></button>
+      <button class="ccb on lock" data-cc="BY"><b>BY</b><svg class="ccg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="8" r="2.2"/><path d="M8.5 18v-4a3.5 3.5 0 0 1 7 0v4"/></svg><span>Adını ver</span><small>Her CC lisansında var</small></button>
+      <button class="ccb" data-cc="NC"><b>NC</b><svg class="ccg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 5v14M15 8.5c-.8-1-1.8-1.4-3-1.4-1.8 0-3 1-3 2.3s1.2 2 3 2.4 3 1.1 3 2.5-1.2 2.5-3 2.5c-1.4 0-2.6-.5-3.3-1.7M5 5l14 14"/></svg><span>Ticari kullanma</span><small>Satış ve reklam yok</small></button>
+      <button class="ccb" data-cc="ND"><b>ND</b><svg class="ccg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M7.5 10h9M7.5 14h9"/></svg><span>Değiştirme</span><small>Olduğu gibi kullan</small></button>
+      <button class="ccb" data-cc="SA"><b>SA</b><svg class="ccg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M17 12a5 5 0 1 1-1.5-3.6L17 10"/><path d="M17 6.5V10h-3.5"/></svg><span>Aynı lisansla paylaş</span><small>Değiştirirsen aynı izinle paylaş</small></button>
     </div>
     <div class="ccout">
       <span class="ccname" id="ccname">CC BY</span>
